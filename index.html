@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#070b14">
-  <title>Vietnam Visa Pass × EasyTrip — #1 Express Visa Run &amp; Urgent E-Visa (1h–4h)</title>
+  <title>Easy Trip &amp; Visa × Vietnam Visa Pass — #1 Express Visa Run &amp; Urgent E-Visa (1h–4h)</title>
   <meta name="description" content="Official VIP Sleeper Bus Visa Runs (Bo Y, Moc Bai, Lao Bao, Huu Nghi), Urgent Vietnam E-Visa 1h–4h & VIP Airport Fast Track. Licensed Easy Trip & Visa Co., Ltd (Tax ID: 4202051389).">
   <link rel="canonical" href="https://vietnamvisapass.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vietnamvisapass.com/">
-  <meta property="og:title" content="Vietnam Visa Pass × EasyTrip — #1 Express Visa Run & Urgent E-Visa (1h–4h)">
+  <meta property="og:title" content="Easy Trip & Visa — Express Visa Run & Urgent E-Visa (1h–4h)">
   <meta property="og:description" content="Official 4-market transparent pricing for Nha Trang, Da Nang & Hanoi Visa Runs + 1h–4h Urgent E-Visa. Kids < 9 ride FREE!">
   <meta property="og:image" content="https://vietnamvisapass.com/hero_background_1780544702935.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/png" href="assets_real/easytrip-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,16 +39,14 @@
   <style>
     :root {
       --bg: #070b14;
-      --surface: rgba(15, 23, 42, 0.84);
-      --card: rgba(15, 23, 42, 0.92);
-      --border: rgba(148, 163, 184, 0.18);
+      --card: rgba(15, 23, 42, 0.88);
+      --border: rgba(148, 163, 184, 0.2);
       --text: #f8fafc;
       --muted: #94a3b8;
       --cyan: #38bdf8;
       --blue: #2563eb;
       --emerald: #34d399;
       --amber: #fbbf24;
-      --rose: #fb7185;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -60,200 +58,231 @@
     }
     [dir="rtl"] { font-family: 'Cairo', sans-serif !important; }
 
-    /* Continuous One-Shot Camera Backdrop (Babysitter Vietnam Style) */
+    /* Continuous One-Shot Camera Backdrop with Subtle Real Hero Texture */
     #camera-backdrop {
       position: fixed; inset: 0; z-index: 0;
-      background: radial-gradient(circle at 18% 20%, rgba(56, 189, 248, 0.18), transparent 46%),
-                  radial-gradient(circle at 84% 78%, rgba(37, 99, 235, 0.22), transparent 52%),
-                  #070b14;
-      transition: background 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      background:
+        linear-gradient(135deg, rgba(7, 11, 20, 0.90) 0%, rgba(15, 23, 42, 0.86) 52%, rgba(7, 11, 20, 0.94) 100%),
+        url('hero_background_1780544702935.png') center/cover no-repeat;
+      transition: filter 0.8s ease;
     }
     .orb {
-      position: fixed; border-radius: 9999px; filter: blur(80px);
-      pointer-events: none; z-index: 1; opacity: 0.45;
+      position: fixed; border-radius: 9999px; filter: blur(85px);
+      pointer-events: none; z-index: 1; opacity: 0.36;
       transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .orb-1 { width: 340px; height: 340px; background: #0284c7; top: -90px; left: -60px; }
-    .orb-2 { width: 380px; height: 380px; background: #1d4ed8; bottom: -110px; right: -80px; }
+    .orb-1 { width: 360px; height: 360px; background: #0284c7; top: -100px; left: -80px; }
+    .orb-2 { width: 400px; height: 400px; background: #1d4ed8; bottom: -120px; right: -90px; }
+
+    /* Transparent Floating Brand Icons Stage (Inspired by Babysitter Vietnam) */
+    #floating-icons {
+      position: fixed; inset: 0; pointer-events: none; z-index: 2; overflow: hidden;
+    }
+    .float-icon {
+      position: absolute; opacity: 0.10; filter: drop-shadow(0 12px 24px rgba(0,0,0,0.45));
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+      user-select: none;
+    }
+    @media (min-width: 1024px) { .float-icon { opacity: 0.24; } }
+    .fi-1 { width: 78px; top: 14%; right: 4%; animation: bob 6s ease-in-out infinite; }
+    .fi-2 { width: 64px; bottom: 16%; left: 3%; animation: bob 7.2s ease-in-out infinite reverse; }
+    .fi-3 { width: 58px; bottom: 18%; right: 6%; animation: bob 6.8s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-9px) rotate(3deg); } }
 
     /* Fixed Top Bar */
     .topbar {
       position: fixed; top: 0; left: 0; right: 0; z-index: 40;
-      height: calc(58px + env(safe-area-inset-top));
-      padding: env(safe-area-inset-top) 16px 0;
-      background: rgba(7, 11, 20, 0.82);
+      height: calc(56px + env(safe-area-inset-top));
+      padding: env(safe-area-inset-top) 14px 0;
+      background: rgba(7, 11, 20, 0.86);
       backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
-    .brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: #fff; }
-    .brand img { width: 32px; height: 32px; border-radius: 8px; object-fit: cover; }
-    .brand-t { font-weight: 800; font-size: 14.5px; letter-spacing: -0.01em; line-height: 1.15; }
-    .brand-sub { font-size: 10.5px; color: var(--cyan); font-weight: 600; }
+    .brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: #fff; min-width: 0; }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; object-fit: contain; background: rgba(255,255,255,0.06); padding: 2px; }
+    .brand-t { font-weight: 800; font-size: 14px; line-height: 1.15; white-space: nowrap; }
+    .brand-sub { font-size: 10px; color: var(--cyan); font-weight: 600; white-space: nowrap; }
     .lang-bar { display: flex; gap: 4px; align-items: center; }
     .lang-pill {
-      border: 1px solid var(--border); background: rgba(30, 41, 59, 0.7); color: var(--muted);
-      padding: 5px 8px; border-radius: 8px; font-size: 11.5px; font-weight: 700; cursor: pointer; transition: 0.15s;
+      border: 1px solid var(--border); background: rgba(30, 41, 59, 0.75); color: var(--muted);
+      padding: 5px 7px; border-radius: 7px; font-size: 11px; font-weight: 700; cursor: pointer; transition: 0.15s;
     }
     .lang-pill.active, .lang-pill:hover { background: var(--blue); border-color: var(--cyan); color: #fff; }
     .top-cta {
       background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; border: none;
       padding: 7px 12px; border-radius: 9px; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap;
     }
-    @media (max-width: 640px) { .top-cta { display: none; } .brand-sub { display: none; } }
+    @media (max-width: 680px) { .top-cta { display: none; } .brand-sub { display: none; } }
 
-    /* Straight-Axis One-Shot Camera Stage */
+    /* One-Shot Camera Stage (Responsive Desktop 16:9 & Mobile 9:16) */
     #oneshot-stage {
       position: relative; width: 100vw; height: 100dvh; z-index: 10;
       perspective: 1400px; overflow: hidden;
     }
     .shot-scene {
       position: absolute; inset: 0; max-width: 100vw;
-      padding: calc(68px + env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) calc(68px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+      padding: calc(64px + env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) calc(64px + env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
       display: flex; align-items: flex-start; justify-content: center;
       opacity: 0; pointer-events: none; visibility: hidden;
-      transform: translate3d(0, 48px, -110px) scale(0.94);
-      filter: blur(6px);
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-                  opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
-                  filter 0.54s cubic-bezier(0.22, 1, 0.36, 1),
-                  visibility 0s linear 0.65s;
+      transform: translate3d(0, 46px, -100px) scale(0.94);
+      filter: blur(5px);
+      transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.50s cubic-bezier(0.22, 1, 0.36, 1),
+                  filter 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0s linear 0.62s;
       will-change: transform, opacity, filter;
       overflow: hidden;
     }
     @media (min-width: 1024px) {
-      .shot-scene { align-items: center; padding: 74px 40px 72px; }
+      .shot-scene { align-items: center; padding: 68px 44px 66px; }
     }
     .shot-scene.is-active {
       opacity: 1; pointer-events: auto; visibility: visible;
       transform: translate3d(0, 0, 0) scale(1); filter: blur(0);
-      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-                  opacity 0.54s cubic-bezier(0.22, 1, 0.36, 1),
-                  filter 0.54s cubic-bezier(0.22, 1, 0.36, 1),
+      transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+                  filter 0.52s cubic-bezier(0.22, 1, 0.36, 1),
                   visibility 0s linear 0s;
       z-index: 3;
     }
-    .shot-scene.is-past {
-      opacity: 0; pointer-events: none; visibility: hidden;
-      transform: translate3d(0, -48px, 85px) scale(1.05); filter: blur(5px); z-index: 2;
-    }
-    .shot-scene.is-future {
-      opacity: 0; pointer-events: none; visibility: hidden;
-      transform: translate3d(0, 48px, -110px) scale(0.94); filter: blur(6px); z-index: 1;
-    }
+    .shot-scene.is-past { opacity: 0; visibility: hidden; transform: translate3d(0, -46px, 80px) scale(1.04); filter: blur(5px); z-index: 2; }
+    .shot-scene.is-future { opacity: 0; visibility: hidden; transform: translate3d(0, 46px, -100px) scale(0.94); filter: blur(5px); z-index: 1; }
+
     .shot-inner {
-      width: 100%; max-width: 1120px; max-height: 100%;
+      width: 100%; max-width: 1140px; max-height: 100%;
       overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch;
-      scrollbar-width: none; padding-bottom: 10px;
+      scrollbar-width: none; padding: 2px 2px 10px;
     }
     .shot-inner::-webkit-scrollbar { display: none; }
+
+    /* Responsive Grids & Proportions */
+    .hero-split { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: center; }
+    @media (max-width: 900px) { .hero-split { grid-template-columns: 1fr; gap: 14px; } }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; }
+    @media (max-width: 960px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 680px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
 
     /* Typography & Cards */
     .badge {
       display: inline-flex; align-items: center; gap: 6px;
-      padding: 4px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
-      background: rgba(56, 189, 248, 0.14); color: var(--cyan); border: 1px solid rgba(56, 189, 248, 0.32);
+      padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 700;
+      background: rgba(56, 189, 248, 0.14); color: var(--cyan); border: 1px solid rgba(56, 189, 248, 0.34);
     }
     .grad-text {
       background: linear-gradient(90deg, #38bdf8 0%, #60a5fa 50%, #34d399 100%);
       -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
     }
-    h1 { font-size: clamp(26px, 4.4vw, 48px); line-height: 1.12; margin: 12px 0 12px; font-weight: 800; letter-spacing: -0.02em; }
-    h2 { font-size: clamp(20px, 2.8vw, 30px); line-height: 1.2; margin: 8px 0 8px; font-weight: 800; letter-spacing: -0.015em; }
-    .lead { font-size: clamp(13.5px, 1.5vw, 16px); color: #cbd5e1; max-width: 720px; line-height: 1.55; margin: 0 0 18px; }
-
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-    @media (max-width: 900px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } .grid-3 { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 640px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+    h1 { font-size: clamp(24px, 3.8vw, 44px); line-height: 1.13; margin: 10px 0; font-weight: 800; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(19px, 2.5vw, 28px); line-height: 1.2; margin: 7px 0 8px; font-weight: 800; letter-spacing: -0.015em; }
+    .lead { font-size: clamp(13px, 1.35vw, 15px); color: #cbd5e1; line-height: 1.55; margin: 0 0 14px; }
 
     .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 15px 16px; backdrop-filter: blur(10px);
+      background: var(--card); border: 1px solid var(--border); border-radius: 13px;
+      padding: 13px 15px; backdrop-filter: blur(10px);
     }
-    .card.featured { border-color: rgba(56, 189, 248, 0.55); box-shadow: 0 10px 30px -10px rgba(56, 189, 248, 0.3); }
-    .card h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
-    .card p { margin: 0; font-size: 13px; color: #cbd5e1; line-height: 1.5; }
+    .card.featured { border-color: rgba(56, 189, 248, 0.55); box-shadow: 0 10px 28px -10px rgba(56, 189, 248, 0.32); }
+    .card h3 { margin: 0 0 5px; font-size: 14.5px; font-weight: 700; }
+    .card p { margin: 0; font-size: 12.5px; color: #cbd5e1; line-height: 1.5; }
 
-    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    /* Real Photo Cards (Clean 16:9 Aspect Ratio) */
+    .photo-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+    .photo-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
+    .photo-card .pc-body { padding: 11px 13px; }
+    .hero-mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .hero-mosaic img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; border: 1px solid var(--border); }
+    .hero-mosaic .wide { grid-column: span 2; aspect-ratio: 16/9; }
+    @media (max-width: 900px) { .hero-mosaic .hide-m { display: none; } .hero-mosaic .wide { aspect-ratio: 21/9; } }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 9px; }
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-      padding: 11px 16px; border-radius: 11px; font-size: 13.5px; font-weight: 700;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 10px 14px; border-radius: 10px; font-size: 13px; font-weight: 700;
       text-decoration: none; cursor: pointer; border: 1px solid var(--border);
-      background: rgba(30, 41, 59, 0.85); color: #fff; transition: 0.16s;
+      background: rgba(30, 41, 59, 0.88); color: #fff; transition: 0.16s;
     }
     .btn:hover { background: #334155; transform: translateY(-1px); }
-    .btn-primary { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: transparent; box-shadow: 0 8px 22px -6px rgba(37, 99, 235, 0.65); }
+    .btn-primary { background: linear-gradient(135deg, #0284c7, #2563eb); border-color: transparent; box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.65); }
     .btn-green { background: linear-gradient(135deg, #059669, #10b981); border-color: transparent; }
 
-    .stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 18px; }
+    .stat-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 14px; }
     @media (max-width: 640px) { .stat-strip { grid-template-columns: repeat(2, 1fr); } }
-    .stat-box { background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px; }
-    .stat-box b { display: block; font-size: 19px; color: var(--cyan); }
-    .stat-box span { font-size: 11.5px; color: var(--muted); }
+    .stat-box { background: rgba(15, 23, 42, 0.78); border: 1px solid var(--border); border-radius: 11px; padding: 9px 11px; }
+    .stat-box b { display: block; font-size: 17px; color: var(--cyan); }
+    .stat-box span { font-size: 11px; color: var(--muted); }
 
-    /* Price Rows */
-    .p-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 7px 0; border-bottom: 1px solid rgba(148, 163, 184, 0.12); font-size: 12.5px; }
+    /* Price Rows & Calculator */
+    .p-row { display: flex; justify-content: space-between; align-items: center; gap: 6px; padding: 6px 0; border-bottom: 1px solid rgba(148, 163, 184, 0.12); font-size: 12.2px; }
     .p-row:last-child { border-bottom: none; }
     .p-row strong { color: var(--cyan); white-space: nowrap; }
     .p-row.hot strong { color: var(--emerald); }
 
-    /* Calculator Controls */
-    .city-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .city-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 9px; }
     .city-btn {
-      padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border);
-      background: #0f172a; color: var(--muted); font-size: 12.5px; font-weight: 700; cursor: pointer;
+      padding: 6px 11px; border-radius: 8px; border: 1px solid var(--border);
+      background: #0f172a; color: var(--muted); font-size: 12px; font-weight: 700; cursor: pointer;
     }
     .city-btn.active { background: rgba(56, 189, 248, 0.18); border-color: var(--cyan); color: #fff; }
     .route-item {
-      display: flex; justify-content: space-between; align-items: center; gap: 10px;
-      padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
-      background: rgba(15, 23, 42, 0.7); cursor: pointer; margin-bottom: 7px; transition: 0.15s;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 9px 11px; border-radius: 10px; border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.72); cursor: pointer; margin-bottom: 6px; transition: 0.15s;
     }
-    .route-item.active { border-color: var(--cyan); background: rgba(56, 189, 248, 0.12); }
-    .route-item b { font-size: 13px; display: block; }
-    .route-item small { font-size: 11.5px; color: var(--muted); }
-    .route-price { font-weight: 800; color: var(--emerald); font-size: 13.5px; white-space: nowrap; }
+    .route-item.active { border-color: var(--cyan); background: rgba(56, 189, 248, 0.14); }
+    .route-item b { font-size: 12.5px; display: block; }
+    .route-item small { font-size: 11px; color: var(--muted); }
+    .route-price { font-weight: 800; color: var(--emerald); font-size: 13px; white-space: nowrap; }
     .inp, select {
-      width: 100%; padding: 10px 11px; border-radius: 9px; border: 1px solid var(--border);
-      background: #0b1220; color: #fff; font-size: 13px; outline: none;
+      width: 100%; padding: 9px 11px; border-radius: 9px; border: 1px solid var(--border);
+      background: #0b1220; color: #fff; font-size: 12.5px; outline: none;
     }
     .inp:focus, select:focus { border-color: var(--cyan); }
     .total-box {
       background: linear-gradient(135deg, rgba(2, 132, 199, 0.22), rgba(16, 185, 129, 0.16));
-      border: 1px solid rgba(56, 189, 248, 0.4); border-radius: 12px; padding: 14px;
+      border: 1px solid rgba(56, 189, 248, 0.42); border-radius: 11px; padding: 12px;
     }
-    .total-val { font-size: 28px; font-weight: 800; color: var(--emerald); margin: 2px 0; }
-    .policy-note { font-size: 12px; color: #cbd5e1; margin-top: 8px; line-height: 1.45; }
+    .total-val { font-size: 26px; font-weight: 800; color: var(--emerald); margin: 2px 0; }
+    .policy-note { font-size: 11.5px; color: #cbd5e1; margin-top: 6px; line-height: 1.45; }
 
-    /* Videos */
-    .vid-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+    /* Interactive Q&A Accordion (Edited from Real Telegram & CRM Chat) */
+    .qa-item {
+      background: var(--card); border: 1px solid var(--border); border-radius: 11px;
+      overflow: hidden; transition: border-color 0.2s;
+    }
+    .qa-item.open { border-color: rgba(56, 189, 248, 0.55); }
+    .qa-q {
+      width: 100%; text-align: left; background: none; border: none; color: #f8fafc;
+      padding: 11px 13px; font-size: 12.8px; font-weight: 700; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    }
+    .qa-a { display: none; padding: 0 13px 11px; font-size: 12.2px; color: #cbd5e1; line-height: 1.5; border-top: 1px solid rgba(148,163,184,0.1); padding-top: 8px; }
+    .qa-item.open .qa-a { display: block; }
+
+    .vid-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; margin-top: 10px; }
     @media (max-width: 768px) { .vid-grid { grid-template-columns: repeat(2, 1fr); } }
     .vid-grid iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 10px; }
 
-    /* Fixed Bottom One-Shot Navigation Bar (Babysitter Vietnam Mobile-First Style) */
+    /* Fixed Bottom One-Shot Navigation Bar */
     .oneshot-nav {
       position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-      padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
-      background: rgba(7, 11, 20, 0.92);
+      padding: 7px 12px calc(7px + env(safe-area-inset-bottom));
+      background: rgba(7, 11, 20, 0.94);
       backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
       border-top: 1px solid var(--border);
       display: flex; align-items: center; justify-content: space-between; gap: 8px;
     }
     .os-step {
-      padding: 8px 13px; border-radius: 10px; border: 1px solid rgba(148, 163, 184, 0.28);
+      padding: 8px 12px; border-radius: 10px; border: 1px solid rgba(148, 163, 184, 0.28);
       background: #1e293b; color: #f8fafc; font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap;
     }
     .os-step:disabled { opacity: 0.35; cursor: not-allowed; }
-    .os-dots { display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
-    .os-dot {
-      height: 8px; width: 8px; border-radius: 999px; border: none; padding: 0;
-      background: #334155; cursor: pointer; transition: 0.22s;
-    }
-    .os-dot.active { width: 24px; background: var(--cyan); }
+    .os-dots { display: flex; align-items: center; gap: 5px; }
+    .os-dot { height: 7px; width: 7px; border-radius: 999px; border: none; padding: 0; background: #334155; cursor: pointer; transition: 0.2s; }
+    .os-dot.active { width: 22px; background: var(--cyan); }
     .os-label { font-size: 11.5px; color: var(--muted); font-weight: 700; white-space: nowrap; }
-    @media (max-width: 520px) { .os-label { display: none; } }
+    @media (max-width: 540px) { .os-label { display: none; } }
   </style>
 </head>
 <body>
@@ -261,10 +290,17 @@
   <div class="orb orb-1" id="orb1"></div>
   <div class="orb orb-2" id="orb2"></div>
 
+  <!-- FLOATING TRANSPARENT BRAND ICONS (BABYSITTER VIETNAM 1-SHOT SIGNATURE) -->
+  <div id="floating-icons" aria-hidden="true">
+    <img class="float-icon fi-1" src="vvp_logo_concept_1_shield.png" alt="">
+    <img class="float-icon fi-2" src="vvp_logo_concept_3_seal.png" alt="">
+    <img class="float-icon fi-3" src="babysitter_logo.png" alt="">
+  </div>
+
   <!-- FIXED TOP BAR -->
   <header class="topbar">
     <a class="brand" href="#scene-0" onclick="goScene(0);return false;">
-      <img src="favicon.png" alt="EasyTrip">
+      <img src="assets_real/easytrip-logo.png" alt="EasyTrip">
       <div>
         <div class="brand-t">Easy Trip &amp; Visa</div>
         <div class="brand-sub">Vietnam Visa Pass · MST 4202051389</div>
@@ -277,40 +313,87 @@
       <button class="lang-pill" data-lang="ar" onclick="setLang('ar')">AR</button>
       <button class="lang-pill" data-lang="vi" onclick="setLang('vi')">VI</button>
     </div>
-    <button class="top-cta" onclick="goScene(1)" id="t-top-cta">⚡ Calculate &amp; Book</button>
+    <button class="top-cta" onclick="goScene(2)" id="t-top-cta">⚡ Calculate &amp; Book</button>
   </header>
 
-  <!-- ONE-SHOT 7-SCENE CAMERA STAGE -->
+  <!-- 8-SCENE ONE-SHOT CAMERA STAGE -->
   <main id="oneshot-stage">
 
-    <!-- SCENE 0: HERO -->
+    <!-- SCENE 0: HERO + REAL FLEET VISUALS -->
     <section class="shot-scene is-active" data-scene="0">
       <div class="shot-inner">
-        <span class="badge" id="t-hero-badge">⚡ LICENSED VISA RUN &amp; 1-HOUR E-VISA · TAX ID 4202051389</span>
-        <h1><span id="t-h1-1">Vietnam Visa Run &amp;</span> <span class="grad-text" id="t-h1-2">Urgent E-Visa in 1h–4h</span></h1>
-        <p class="lead" id="t-hero-desc">Official VIP Sleeper Bus &amp; Limousine Visa Runs from Nha Trang, Da Nang &amp; Hanoi to Laos (Bo Y, Lao Bao), Cambodia (Moc Bai) &amp; China (Huu Nghi). Transparent 4-market rates &amp; 100% refund guarantee.</p>
-        <div class="btn-row">
-          <button class="btn btn-primary" onclick="goScene(1)" id="t-cta-calc">⚡ Instant Price Calculator</button>
-          <a class="btn btn-green" id="hero-tg-btn" href="https://t.me/visaEASYTRIP" target="_blank" rel="noopener">💬 Telegram 24/7</a>
-          <a class="btn" href="https://wa.me/84853201277" target="_blank" rel="noopener">📱 WhatsApp +84 85 320 1277</a>
-        </div>
-        <div class="stat-strip">
-          <div class="stat-box"><b>15,420+</b><span id="t-st1">Global Expats Served</span></div>
-          <div class="stat-box"><b>1h – 4h</b><span id="t-st2">Fastest Urgent E-Visa</span></div>
-          <div class="stat-box"><b>4.98 ★</b><span id="t-st3">Verified Google Rating</span></div>
-          <div class="stat-box"><b>FREE</b><span id="t-st4">Kids &lt; 9 Bus Ticket</span></div>
+        <div class="hero-split">
+          <div>
+            <span class="badge">⚡ LICENSED VISA RUN &amp; 1-HOUR E-VISA · TAX ID 4202051389</span>
+            <h1><span id="t-h1-1">Vietnam Visa Run &amp;</span> <span class="grad-text" id="t-h1-2">Urgent E-Visa in 1h–4h</span></h1>
+            <p class="lead" id="t-hero-desc">Official VIP Sleeper Bus &amp; Limousine Visa Runs from Nha Trang, Da Nang &amp; Hanoi to Laos, Cambodia &amp; China. Real fleet, transparent 4-market rates &amp; 100% refund guarantee.</p>
+            <div class="btn-row">
+              <button class="btn btn-primary" onclick="goScene(2)" id="t-cta-calc">⚡ Instant Price Calculator</button>
+              <a class="btn btn-green" id="hero-tg-btn" href="https://t.me/visaEASYTRIP" target="_blank" rel="noopener">💬 Telegram 24/7</a>
+              <a class="btn" href="https://wa.me/84853201277" target="_blank" rel="noopener">📱 WhatsApp</a>
+            </div>
+            <div class="stat-strip">
+              <div class="stat-box"><b>15,420+</b><span id="t-st1">Expats Served</span></div>
+              <div class="stat-box"><b>1h – 4h</b><span id="t-st2">Urgent E-Visa</span></div>
+              <div class="stat-box"><b>4.98 ★</b><span id="t-st3">Google Rating</span></div>
+              <div class="stat-box"><b>FREE</b><span id="t-st4">Kids &lt; 9 Bus</span></div>
+            </div>
+          </div>
+          <div class="hero-mosaic">
+            <img class="wide" src="assets_real/real-bus-1.jpg" alt="EasyTrip VIP Sleeper Bus">
+            <img class="hide-m" src="assets_real/real-border-1.jpg" alt="Border Crossing Assistant">
+            <img class="hide-m" src="assets_real/real-evisa.png" alt="Approved Vietnam E-Visa">
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SCENE 1: INSTANT 1-TAP CALCULATOR -->
+    <!-- SCENE 1: REAL 4-STEP VISA RUN JOURNEY (FROM TELEGRAM BUS GROUP OPS) -->
     <section class="shot-scene is-future" data-scene="1">
       <div class="shot-inner">
-        <span class="badge" id="t-calc-badge">⚡ INSTANT 4-MARKET ESTIMATOR</span>
+        <span class="badge">🚌 REAL 4-STEP VISA RUN JOURNEY (FROM LIVE BUS OPS)</span>
+        <h2 id="t-jrn-title">How Your Same-Day Border Run Works Step-by-Step</h2>
+        <div class="grid-4" style="margin-top:10px;">
+          <div class="card photo-card">
+            <img src="3d_step1_bus.jpg" alt="Step 1 Sleeper Bus">
+            <div class="pc-body">
+              <h3>1. 21:15 / 21:30 · Board VIP Bus</h3>
+              <p id="t-j1">Pick your sleeper cabin seat (A1–A10, B1–B10; lower odd, upper even). Arrive 20–30m early at 04 Tran Phu or 40 Hon Chong.</p>
+            </div>
+          </div>
+          <div class="card photo-card">
+            <img src="3d_step2_exit.jpg" alt="Step 2 Exit Stamp">
+            <div class="pc-body">
+              <h3>2. 06:30 · Exit Stamp Photo</h3>
+              <p id="t-j2">Arrive at Bo Y / Moc Bai border. Get Vietnam exit stamp &amp; send a clear 4-corner photo to EasyTrip Telegram immediately.</p>
+            </div>
+          </div>
+          <div class="card photo-card">
+            <img src="3d_step3_neutral.jpg" alt="Step 3 Border Lounge">
+            <div class="pc-body">
+              <h3>3. 08:00–11:30 · E-Visa Issued</h3>
+              <p id="t-j3">Relax in the border area while our team pushes your 4-hour Urgent E-Visa before 09:10 and delivers it privately before 11:30.</p>
+            </div>
+          </div>
+          <div class="card photo-card">
+            <img src="3d_step4_evisa.jpg" alt="Step 4 Re-enter Vietnam">
+            <div class="pc-body">
+              <h3>4. 13:00 · Re-Enter &amp; Return</h3>
+              <p id="t-j4">Re-enter Vietnam with your fresh 90-day stamp (print at Moc Bai; phone digital at Bo Y). Check stamp date &amp; ride back comfortably!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 2: INSTANT 4-MARKET PRICE CALCULATOR -->
+    <section class="shot-scene is-future" data-scene="2">
+      <div class="shot-inner">
+        <span class="badge">⚡ INSTANT 4-MARKET ESTIMATOR</span>
         <h2 id="t-calc-title">Calculate Exact Price &amp; Book in 1 Tap</h2>
-        <div class="grid-2" style="margin-top:12px;">
+        <div class="grid-2" style="margin-top:10px;">
           <div class="card">
-            <div class="city-tabs" id="city-tabs">
+            <div class="city-tabs">
               <button class="city-btn active" data-city="nhatrang" onclick="selectCity('nhatrang')">🏖️ Nha Trang</button>
               <button class="city-btn" data-city="danang" onclick="selectCity('danang')">🌉 Da Nang</button>
               <button class="city-btn" data-city="hanoi" onclick="selectCity('hanoi')">🏛️ Hanoi</button>
@@ -318,36 +401,36 @@
             </div>
             <div id="route-list"></div>
           </div>
-          <div class="card" style="display:flex;flex-direction:column;gap:12px;justify-content:space-between;">
+          <div class="card" style="display:flex;flex-direction:column;gap:10px;justify-content:space-between;">
             <div>
-              <label style="font-size:12px;color:var(--muted);font-weight:700;display:block;margin-bottom:5px;" id="t-lbl-ev">E-Visa 90-Day Processing Speed:</label>
+              <label style="font-size:12px;color:var(--muted);font-weight:700;display:block;margin-bottom:5px;">E-Visa 90-Day Processing Speed:</label>
               <select id="sel-evisa" onchange="recalc()"></select>
-              <label style="display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13px;cursor:pointer;">
+              <label style="display:flex;align-items:center;gap:8px;margin-top:9px;font-size:12.5px;cursor:pointer;">
                 <input type="checkbox" id="chk-multi" onchange="recalc()">
-                <span id="t-lbl-multi">Upgrade Multiple Entry (+1.000.000 ₫)</span>
+                <span>Upgrade Multiple Entry (+1.000.000 ₫)</span>
               </label>
             </div>
             <div class="total-box">
-              <div style="font-size:11.5px;color:var(--muted);font-weight:700;text-transform:uppercase;" id="t-lbl-total">Estimated Total Package</div>
+              <div style="font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;">Estimated Total Package</div>
               <div class="total-val" id="calc-total">4.000.000 ₫</div>
-              <div style="font-size:12.5px;color:#e2e8f0;" id="calc-summary"></div>
+              <div style="font-size:12px;color:#e2e8f0;" id="calc-summary"></div>
               <div class="policy-note" id="calc-policy"></div>
             </div>
             <div class="btn-row">
-              <a class="btn btn-primary" style="flex:1" id="btn-book-tg" href="#" target="_blank" rel="noopener">✈️ Book via Telegram</a>
-              <a class="btn btn-green" style="flex:1" id="btn-book-wa" href="#" target="_blank" rel="noopener">📱 Book via WhatsApp</a>
+              <a class="btn btn-primary" style="flex:1" id="btn-book-tg" href="#" target="_blank" rel="noopener">✈️ Book Telegram</a>
+              <a class="btn btn-green" style="flex:1" id="btn-book-wa" href="#" target="_blank" rel="noopener">📱 Book WhatsApp</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SCENE 2: OFFICIAL 4-MARKET RATE CARDS -->
-    <section class="shot-scene is-future" data-scene="2">
+    <!-- SCENE 3: OFFICIAL 4-MARKET RATE CARDS -->
+    <section class="shot-scene is-future" data-scene="3">
       <div class="shot-inner">
         <span class="badge">💎 OFFICIAL 4-MARKET RATE CARD</span>
         <h2 id="t-price-title">Transparent Pricing · Zero Hidden Fees</h2>
-        <div class="grid-4" style="margin-top:12px;">
+        <div class="grid-4" style="margin-top:10px;">
           <div class="card featured">
             <h3>🚍 Nha Trang Visa Run</h3>
             <div class="p-row"><span>Bo Y (45D Laos · Daily)</span><strong id="p-boy-45">1.400.000 ₫</strong></div>
@@ -375,8 +458,7 @@
           </div>
           <div class="card">
             <h3>⭐ VIP Fast Track</h3>
-            <div class="p-row"><span>Noi Bai (HAN) Arrival</span><strong id="p-ft-hn">1.200.000 ₫</strong></div>
-            <div class="p-row"><span>Tan Son Nhat (SGN)</span><strong id="p-ft-sg">1.200.000 ₫</strong></div>
+            <div class="p-row"><span>Noi Bai (HAN) / SGN</span><strong id="p-ft-hn">1.200.000 ₫</strong></div>
             <div class="p-row hot"><span>DAD / CXR / PQC VIP</span><strong id="p-ft-vip">1.855.000 ₫</strong></div>
             <div class="p-row"><span>Laos Border Fast Track</span><strong id="p-ft-lao">300.000 ₫</strong></div>
             <div class="p-row hot"><span>Babysitter Vietnam</span><strong>-25% OFF</strong></div>
@@ -385,88 +467,88 @@
       </div>
     </section>
 
-    <!-- SCENE 3: BORDER RULES & TIMETABLE -->
-    <section class="shot-scene is-future" data-scene="3">
+    <!-- SCENE 4: BORDER ROUTING WITH REAL BORDER PHOTOS -->
+    <section class="shot-scene is-future" data-scene="4">
       <div class="shot-inner">
-        <span class="badge">🗺️ ANTI-OVERSTAY BORDER RULES &amp; TIMETABLE</span>
-        <h2 id="t-rule-title">Exact Border Routing &amp; Departure Schedule</h2>
-        <div class="grid-2" style="margin-top:12px;">
-          <div class="card featured">
-            <h3>🇱🇦 Nha Trang ⇄ Bo Y (Laos)</h3>
-            <p>• <b>Allowed Nationalities ONLY:</b> Russia, Belarus, South Korea, Japan, Luxembourg &amp; 12 ASEAN countries.<br>
-            • <b>45D Free Visa:</b> Daily departures (`21:15` No. 4 Tran Phu · `21:30` 40 Hon Chong).<br>
-            • <b>90D E-Visa:</b> Tue, Thu, Sun nights (`21:30`). Digital E-Visa accepted on phone.</p>
+        <span class="badge">🗺️ ANTI-OVERSTAY BORDER RULES &amp; REAL BORDER GATES</span>
+        <h2 id="t-rule-title">Exact Border Routing &amp; Timetable</h2>
+        <div class="grid-3" style="margin-top:10px;">
+          <div class="card photo-card featured">
+            <img src="vve_bo_y_border.png" alt="Bo Y Laos Border">
+            <div class="pc-body">
+              <h3>🇱🇦 Bo Y (Laos) — Nha Trang</h3>
+              <p><b>ONLY:</b> Russia, Belarus, Korea, Japan, Luxembourg &amp; 12 ASEAN. 45D daily (`21:15`), 90D Tue/Thu/Sun (`21:30`). Border fee: `140k ₫`.</p>
+            </div>
           </div>
-          <div class="card">
-            <h3>🇰🇭 Nha Trang ⇄ Moc Bai (Cambodia)</h3>
-            <p>• <b>Required for ALL other nationalities:</b> USA, UK, EU, Australia, Canada, Kazakhstan, Ukraine, Uzbekistan, Kyrgyzstan, Middle East…<br>
-            • <b>Schedule:</b> Tue, Thu, Sun (`21:30` at 40 Hon Chong).<br>
-            • <b>Important:</b> Printed paper E-Visa is mandatory at Moc Bai border.</p>
+          <div class="card photo-card">
+            <img src="vve_moc_bai_border.png" alt="Moc Bai Cambodia Border">
+            <div class="pc-body">
+              <h3>🇰🇭 Moc Bai (Cambodia) — All Nat.</h3>
+              <p><b>Mandatory for:</b> US, UK, EU, AU, CA, KZ, UA, UZ, KG, Middle East. Tue/Thu/Sun (`21:30` at 40 Hon Chong). Paper E-Visa required.</p>
+            </div>
           </div>
-          <div class="card">
-            <h3>🌉 Da Nang ⇄ Lao Bao (Laos)</h3>
-            <p>• <b>90D Combo:</b> Mon–Fri (`05:30 – 18:30`), E-Visa issued same day.<br>
-            • <b>45D Free Visa:</b> Mon–Sat (`05:30`), 10-hour round trip.</p>
-          </div>
-          <div class="card">
-            <h3>🇨🇳 Hanoi ⇄ Huu Nghi (China)</h3>
-            <p>• <b>VIP Limousine (9–11 seats):</b> Daily departures `09:00 AM` · Return same day `17:30–19:00`.<br>
-            • <b>Weekend Rule:</b> Ultra-urgent 4h E-Visa operates Mon–Fri (contact GM for weekend exceptions).</p>
+          <div class="card photo-card">
+            <img src="vve_lao_bao_border.png" alt="Lao Bao Border Da Nang">
+            <div class="pc-body">
+              <h3>🌉 Lao Bao (Da Nang) &amp; Huu Nghi</h3>
+              <p>Da Nang 90D Mon–Fri (`05:30–18:30`), 45D Mon–Sat. Hanoi ⇄ Huu Nghi VIP Limousine daily (`09:00–17:30`).</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SCENE 4: EXPAT LEGAL ECOSYSTEM -->
-    <section class="shot-scene is-future" data-scene="4">
+    <!-- SCENE 5: REAL CUSTOMER Q&A (EDITED FROM CRM & TELEGRAM BUS GROUP) -->
+    <section class="shot-scene is-future" data-scene="5">
       <div class="shot-inner">
-        <span class="badge" id="t-exp-badge">🌐 COMPLETE EXPAT LEGAL &amp; FAMILY ECOSYSTEM</span>
-        <h2 id="t-exp-title">Beyond Visa Run: Legal Support &amp; Family Care</h2>
-        <div class="grid-2" id="expat-grid" style="margin-top:12px;"></div>
+        <span class="badge">❓ REAL CUSTOMER Q&amp;A (FROM 8,900+ TELEGRAM &amp; BUS CHATS)</span>
+        <h2 id="t-qa-title">Everything Expats Ask Before Boarding</h2>
+        <div class="grid-2" id="qa-grid" style="margin-top:10px;"></div>
       </div>
     </section>
 
-    <!-- SCENE 5: LEGAL OFFICE, 3 GPS PICKUPS & REAL VIDEOS -->
-    <section class="shot-scene is-future" data-scene="5">
+    <!-- SCENE 6: EXPAT LEGAL ECOSYSTEM, OFFICE & 4 REAL TRIP VIDEOS -->
+    <section class="shot-scene is-future" data-scene="6">
       <div class="shot-inner">
-        <span class="badge">📍 VERIFIED LEGAL COMPANY · 3 GPS PICKUP POINTS · REAL FLEET</span>
-        <h2 id="t-loc-title">Easy Trip &amp; Visa Co., Ltd (Tax ID: 4202051389 · Since 2015)</h2>
+        <span class="badge">🏢 LICENSED COMPANY (MST 4202051389) · EXPAT CARE · REAL VIDEOS</span>
+        <h2 id="t-loc-title">Legal Office, Expat Support &amp; Sister Brand (-25%)</h2>
+        <div class="grid-4" id="expat-grid" style="margin-top:8px;"></div>
         <div class="grid-3" style="margin-top:10px;">
           <div class="card">
-            <h3>🏢 Main Legal Office</h3>
-            <p>21 Phan Vinh St, Vinh Nguyen, Nha Trang, Khanh Hoa</p>
-            <a class="btn" style="margin-top:8px;width:100%;padding:8px" href="https://maps.app.goo.gl/LZNTquqEqLaRbSwZ9" target="_blank" rel="noopener">Google Maps ↗</a>
+            <h3>🏢 21 Phan Vinh, Nha Trang</h3>
+            <p>Main Legal Office · MST 4202051389</p>
+            <a class="btn" style="margin-top:6px;width:100%;padding:7px" href="https://maps.app.goo.gl/LZNTquqEqLaRbSwZ9" target="_blank" rel="noopener">Google Maps ↗</a>
           </div>
           <div class="card">
-            <h3>🚏 Pickup #1 — 04 Tran Phu</h3>
-            <p>755W+CFW Central Nha Trang · 21:15 (45D Laos Daily)</p>
-            <a class="btn" style="margin-top:8px;width:100%;padding:8px" href="https://www.google.com/maps/search/?api=1&query=12.258617,109.1962066" target="_blank" rel="noopener">Google Maps ↗</a>
+            <h3>🚏 04 Tran Phu (21:15)</h3>
+            <p>Pickup #1 · 45D Laos Daily</p>
+            <a class="btn" style="margin-top:6px;width:100%;padding:7px" href="https://www.google.com/maps/search/?api=1&query=12.258617,109.1962066" target="_blank" rel="noopener">Google Maps ↗</a>
           </div>
           <div class="card">
-            <h3>🚌 Pickup #2 — 40 Hon Chong</h3>
-            <p>Oceanus / Muong Thanh Vien Trieu · 21:30 (Bo Y &amp; Moc Bai)</p>
-            <a class="btn" style="margin-top:8px;width:100%;padding:8px" href="https://maps.app.goo.gl/y8DjaoCNDsRyZN9B8" target="_blank" rel="noopener">Google Maps ↗</a>
+            <h3>🚌 40 Hon Chong (21:30)</h3>
+            <p>Pickup #2 · Oceanus (Bo Y &amp; Moc Bai)</p>
+            <a class="btn" style="margin-top:6px;width:100%;padding:7px" href="https://maps.app.goo.gl/y8DjaoCNDsRyZN9B8" target="_blank" rel="noopener">Google Maps ↗</a>
           </div>
         </div>
         <div class="vid-grid">
-          <iframe loading="lazy" src="https://www.youtube.com/embed/KlBujMJgr3E" title="Real Visa Run 1" allowfullscreen></iframe>
-          <iframe loading="lazy" src="https://www.youtube.com/embed/O1OPevvBv8k" title="Real Visa Run 2" allowfullscreen></iframe>
-          <iframe loading="lazy" src="https://www.youtube.com/embed/SagP5FOfJd0" title="Real Visa Run 3" allowfullscreen></iframe>
-          <iframe loading="lazy" src="https://www.youtube.com/embed/sQ-eKXhon64" title="Real Visa Run 4" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/KlBujMJgr3E" title="Real Trip 1" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/O1OPevvBv8k" title="Real Trip 2" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/SagP5FOfJd0" title="Real Trip 3" allowfullscreen></iframe>
+          <iframe loading="lazy" src="https://www.youtube.com/embed/sQ-eKXhon64" title="Real Trip 4" allowfullscreen></iframe>
         </div>
       </div>
     </section>
 
-    <!-- SCENE 6: 1-TAP QUICK BOOKING & 24/7 CONCIERGE -->
-    <section class="shot-scene is-future" data-scene="6">
+    <!-- SCENE 7: 10-SECOND QUICK BOOKING & 24/7 CONCIERGE -->
+    <section class="shot-scene is-future" data-scene="7">
       <div class="shot-inner">
         <span class="badge">💬 24/7 MULTILINGUAL CONCIERGE (EN · RU · KR · AR · VI)</span>
-        <h2 id="t-book-title">Ready to Renew Safely? Send 3 Details in 10 Seconds</h2>
-        <div class="grid-2" style="margin-top:12px;">
+        <h2 id="t-book-title">Send 3 Details &amp; Lock Your Seat in 10 Seconds</h2>
+        <div class="grid-2" style="margin-top:10px;">
           <div class="card featured">
-            <h3 style="margin-bottom:10px;" id="t-form-h">⚡ Quick 3-Step Visa Screening</h3>
-            <div style="display:flex;flex-direction:column;gap:9px;">
-              <input class="inp" id="q-nat" placeholder="1. Your Nationality (e.g. Russia, USA, Korea, UAE…)">
+            <h3 style="margin-bottom:9px;">⚡ Quick 3-Step Screening (Zero Overstay)</h3>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <input class="inp" id="q-nat" placeholder="1. Your Nationality (Russia, USA, Korea, UAE…)">
               <input class="inp" id="q-exp" type="date" title="Visa Expiry Date">
               <select id="q-city">
                 <option value="Nha Trang">City: Nha Trang</option>
@@ -474,9 +556,9 @@
                 <option value="Hanoi">City: Hanoi</option>
                 <option value="Ho Chi Minh City">City: Ho Chi Minh City</option>
               </select>
-              <div class="btn-row" style="margin-top:4px;">
-                <button class="btn btn-primary" style="flex:1" onclick="sendQuickBook('tg')">✈️ Send via Telegram</button>
-                <button class="btn btn-green" style="flex:1" onclick="sendQuickBook('wa')">📱 Send via WhatsApp</button>
+              <div class="btn-row" style="margin-top:3px;">
+                <button class="btn btn-primary" style="flex:1" onclick="sendQuickBook('tg')">✈️ Book Telegram</button>
+                <button class="btn btn-green" style="flex:1" onclick="sendQuickBook('wa')">📱 Book WhatsApp</button>
               </div>
             </div>
           </div>
@@ -484,9 +566,10 @@
             <div>
               <h3>🛡️ Official Payment &amp; Guarantee</h3>
               <p style="margin-top:6px;">
-                • <b>B2B / Corporate:</b> Vietcombank `1068582577` — `CONG TY TNHH EASY TRIP &amp; VISA`<br>
+                • <b>Corporate VCB:</b> `1068582577` — `CONG TY TNHH EASY TRIP &amp; VISA`<br>
+                • <b>Payment Cut-off:</b> Before `14:00` on departure day to lock seat.<br>
                 • <b>100% Refund Guarantee:</b> Full refund of service &amp; state fees if unperformed.<br>
-                • <b>Sister Company:</b> <a href="https://www.babysittervietnam.com/" target="_blank" style="color:var(--cyan);">Babysitter Vietnam (-25% Visa privilege)</a>.
+                • <b>Sister Brand:</b> <a href="https://www.babysittervietnam.com/" target="_blank" style="color:var(--cyan);">Babysitter Vietnam (-25% Visa privilege)</a>.
               </p>
             </div>
             <div class="btn-row">
@@ -502,11 +585,11 @@
   </main>
 
   <!-- FIXED BOTTOM ONE-SHOT NAV BAR -->
-  <nav class="oneshot-nav" aria-label="One-Shot Scene Navigation">
+  <nav class="oneshot-nav" aria-label="One-Shot Navigation">
     <button class="os-step" id="btn-prev" onclick="stepScene(-1)">◀ Back</button>
     <div style="display:flex;align-items:center;gap:10px;">
       <div class="os-dots" id="os-dots"></div>
-      <span class="os-label" id="os-label">1 / 7 · Home</span>
+      <span class="os-label" id="os-label">1 / 8 · Home</span>
     </div>
     <button class="os-step" id="btn-next" onclick="stepScene(1)">Next ▶</button>
   </nav>
@@ -519,7 +602,7 @@ const PRICING = {
     ev: { none: 0, d35: 1810000, d2: 2150000, d1: 2200000, h4: 2600000, h2: 3400000, h1: 4600000 },
     multi: 1000000, ft_hn: 1200000, ft_vip: 1855000, ft_lao: 300000,
     tgUrl: 'https://t.me/visaEASYTRIP', tgHandle: '@visaEASYTRIP',
-    policy: '👶 Kids < 9 yrs: FREE bus seat (E-Visa 1.48M ₫) · 🎁 Babysitter Vietnam guests: -25% OFF · 🛂 Bo Y: RU/BY/KR/JP/ASEAN; others: Moc Bai (Tue/Thu/Sun).'
+    policy: '👶 Kids < 9 yrs: FREE bus seat (E-Visa 1.48M ₫) · 🎁 Babysitter Vietnam: -25% OFF · 🛂 Bo Y: RU/BY/KR/JP/ASEAN; others: Moc Bai (Tue/Thu/Sun).'
   },
   ru: {
     boy_45: 1400000, mb_45: 1400000, boy_90: 3400000, mb_90: 4400000, kids: 1480000,
@@ -527,7 +610,7 @@ const PRICING = {
     ev: { none: 0, d35: 1610000, d2: 1760000, d1: 1810000, h4: 2000000, h2: 3400000, h1: 4600000 },
     multi: 1000000, ft_hn: 1200000, ft_vip: 1855000, ft_lao: 300000,
     tgUrl: 'https://t.me/easytripvisa_co_ltd', tgHandle: '@easytripvisa_co_ltd',
-    policy: '👶 Дети до 9 лет: автобус БЕСПЛАТНО (E-Visa 1.48M ₫) · 🎁 Babysitter Vietnam: скидка -25% · 🛂 Бо-И: РФ/РБ/АСЕАН; KZ/UA/UZ/KG — Мокбай (Вт/Чт/Вс).'
+    policy: '👶 Дети до 9 лет: автобус БЕСПЛАТНО (1.48M ₫) · 🎁 Babysitter Vietnam: -25% · 🛂 Бо-И: РФ/РБ/АСЕАН; KZ/UA/UZ/KG — Мокбай (Вт/Чт/Вс).'
   },
   kr: {
     boy_45: 1400000, mb_45: 1400000, boy_90: 4000000, mb_90: 5000000, kids: 1480000,
@@ -535,7 +618,7 @@ const PRICING = {
     ev: { none: 0, d35: 1810000, d2: 2150000, d1: 2200000, h4: 2600000, h2: 3400000, h1: 4600000 },
     multi: 1000000, ft_hn: 1200000, ft_vip: 1855000, ft_lao: 300000,
     tgUrl: 'https://t.me/visaEASYTRIP', tgHandle: '@visaEASYTRIP',
-    policy: '👶 만 9세 미만 버스 무료 (E-비자 148만동) · 🎁 Babysitter Vietnam 고객 25% 할인 · 🛂 라오스 보이(Bo Y) 국경 이용 가능 (90일 화/목/일).'
+    policy: '👶 만 9세 미만 버스 무료 (148만동) · 🎁 Babysitter Vietnam 25% 할인 · 🛂 보이(Bo Y) 국경 이용 가능 (90일 화/목/일).'
   },
   ar: {
     boy_45: 1400000, mb_45: 1400000, boy_90: 5500000, mb_90: 6500000, kids: 2980000,
@@ -543,7 +626,7 @@ const PRICING = {
     ev: { none: 0, d35: 3310000, d2: 3650000, d1: 3700000, h4: 4100000, h2: 4900000, h1: 6100000 },
     multi: 1000000, ft_hn: 1200000, ft_vip: 1855000, ft_lao: 300000,
     tgUrl: 'https://t.me/visaEASYTRIP', tgHandle: '@visaEASYTRIP',
-    policy: '👶 الأطفال أقل من 9 سنوات: الحافلة مجاناً (2.98M ₫) · 🎁 خصم 25% لعملاء Babysitter Vietnam · 🛂 موك باي متاح لجميع الجنسيات (الثلاثاء/الخميس/الأحد).'
+    policy: '👶 الأطفال أقل من 9 سنوات: الحافلة مجاناً (2.98M ₫) · 🎁 خصم 25% لعملاء Babysitter Vietnam · 🛂 موك باي لجميع الجنسيات (الثلاثاء/الخميس/الأحد).'
   },
   vi: {
     boy_45: 1400000, mb_45: 1400000, boy_90: 3400000, mb_90: 5000000, kids: 1480000,
@@ -551,85 +634,140 @@ const PRICING = {
     ev: { none: 0, d35: 1810000, d2: 2150000, d1: 2200000, h4: 2600000, h2: 3400000, h1: 4600000 },
     multi: 1000000, ft_hn: 1200000, ft_vip: 1855000, ft_lao: 300000,
     tgUrl: 'https://t.me/easytripvisa_co_ltd', tgHandle: '@easytripvisa_co_ltd',
-    policy: '👶 Trẻ < 9 tuổi: MIỄN PHÍ vé xe (E-Visa 1.48M ₫) · 🎁 Khách Babysitter Vietnam giảm 25% · 🛂 Bờ Y: Nga/Belarus/Hàn/Nhật/ASEAN; quốc tịch khác: Mộc Bài (T3/T5/CN).'
+    policy: '👶 Trẻ < 9 tuổi: MIỄN PHÍ vé xe (1.48M ₫) · 🎁 Khách Babysitter Vietnam giảm 25% · 🛂 Bờ Y: Nga/Belarus/Hàn/Nhật/ASEAN; quốc tịch khác: Mộc Bài (T3/T5/CN).'
   }
 };
 
 const TEXTS = {
   en: {
     topCta: '⚡ Calculate & Book', h1a: 'Vietnam Visa Run &', h1b: 'Urgent E-Visa in 1h–4h',
-    heroDesc: 'Official VIP Sleeper Bus & Limousine Visa Runs from Nha Trang, Da Nang & Hanoi to Laos, Cambodia & China. Transparent 4-market rates & 100% refund guarantee.',
-    ctaCalc: '⚡ Instant Price Calculator', calcTitle: 'Calculate Exact Price & Book in 1 Tap',
-    priceTitle: 'Transparent Pricing · Zero Hidden Fees', ruleTitle: 'Exact Border Routing & Departure Schedule',
-    expTitle: 'Beyond Visa Run: Legal Support & Family Care', bookTitle: 'Ready to Renew Safely? Send 3 Details in 10 Seconds',
-    scenes: ['Home', 'Calculator', 'Rate Card', 'Border Rules', 'Expat Care', 'Office & Videos', 'Book 24/7'],
+    heroDesc: 'Official VIP Sleeper Bus & Limousine Visa Runs from Nha Trang, Da Nang & Hanoi to Laos, Cambodia & China. Real fleet, transparent 4-market rates & 100% refund guarantee.',
+    ctaCalc: '⚡ Instant Price Calculator', jrnTitle: 'How Your Same-Day Border Run Works Step-by-Step',
+    calcTitle: 'Calculate Exact Price & Book in 1 Tap', priceTitle: 'Transparent Pricing · Zero Hidden Fees',
+    ruleTitle: 'Exact Border Routing & Timetable', qaTitle: 'Everything Expats Ask Before Boarding',
+    locTitle: 'Legal Office, Expat Support & Sister Brand (-25%)', bookTitle: 'Send 3 Details & Lock Your Seat in 10 Seconds',
+    scenes: ['Home', '4-Step Trip', 'Calculator', 'Rate Card', 'Borders', 'Real Q&A', 'Office & Care', 'Book 24/7'],
     expat: [
-      ['🛠️', 'E-Visa Error Correction', 'Fast correction of wrong passport number, typo in name, or entry port so you clear immigration smoothly.'],
-      ['🏛️', '5-Year Visa Exemption', '5-year visa-free permit for foreigners with Vietnamese family (including common child without official marriage).'],
-      ['📜', 'Criminal Record (Police Check)', 'Official Certificate of No Criminal Record for all nationalities — required for Work Permits & TRC.'],
-      ['👶', 'Babysitter Vietnam (-25% OFF)', 'Sister company (Tax ID: 4202015912). Salaried in-house nannies in 7 cities. -25% OFF Visa & Fast Track!']
+      ['🛠️', 'E-Visa Error Fix', 'Urgent correction of passport number, typo in name, or entry port.'],
+      ['🏛️', '5-Year Exemption', '5-year visa-free permit for foreign families (incl. common child).'],
+      ['📜', 'Police Check', 'Vietnam Criminal Record for all nationalities (Work Permit / TRC).'],
+      ['👶', 'Babysitter -25%', 'Sister brand (MST 4202015912). Salaried nannies + 25% OFF Visa!']
+    ],
+    qa: [
+      ['Can I choose my sleeper bus seat?', 'Yes! Seats A1–A10 & B1–B10 (lower deck odd numbers, upper deck even numbers; no A11/B11). Pick any white open seat on our live seat map.'],
+      ['When is the payment deadline to lock my seat?', 'Before 14:00 on departure day (unpaid holds auto-release). Pay by bank transfer or cash at 21 Phan Vinh office.'],
+      ['What border fees do I pay at Bo Y (Laos)?', 'Total border stamp fee is only 140,000 ₫ (50k × 2 Vietnam side + 20k × 2 Laos side). Moc Bai Cambodia visa is included in our Combo 90D package.'],
+      ['How fast is Urgent 4h E-Visa & do I need to print it?', 'Delivered privately between 08:00–11:30 next morning at the border. Moc Bai requires a printed copy; Bo Y accepts digital copy on your phone.'],
+      ['What documents are needed to apply?', 'Original passport valid ≥ 6 months, clear 4-corner passport photo (no glare/fingers) + white-background portrait photo.'],
+      ['How are children under 9 years old charged?', '100% FREE sleeper bus seat (sharing cabin with parent) + discounted Child E-Visa rate (1.48M ₫ EN/RU/KR; 2.98M ₫ AR).'],
+      ['Are 1h–4h urgent E-Visas processed on weekends?', 'Ultra-urgent 1h–4h runs Mon–Fri (excluding public holidays). Contact our manager directly on Telegram/WhatsApp for weekend exceptions.'],
+      ['What is your refund guarantee?', '100% refund of both service fee & government state fee if the service cannot be executed due to our error.']
     ]
   },
   ru: {
     topCta: '⚡ Расчёт цены', h1a: 'Визаран во Вьетнаме и', h1b: 'Срочная E-Visa за 1–4 ч',
-    heroDesc: 'Официальные слипбасы и лимузины из Нячанга, Дананга и Ханоя в Лаос, Камбоджу и Китай. Прозрачные цены и 100% гарантия возврата.',
-    ctaCalc: '⚡ Рассчитать стоимость', calcTitle: 'Точный расчёт и бронь в 1 клик',
-    priceTitle: 'Официальный прайс-лист · Без скрытых доплат', ruleTitle: 'Правила границ и расписание автобусов',
-    expTitle: 'Юридическая поддержка экспатов и семей', bookTitle: 'Готовы к визарану? Отправьте 3 детали за 10 секунд',
-    scenes: ['Главная', 'Калькулятор', 'Прайс', 'Границы', 'Услуги', 'Офис и видео', 'Бронь 24/7'],
+    heroDesc: 'Официальные слипбасы из Нячанга, Дананга и Ханоя в Лаос, Камбоджу и Китай. Реальный автопарк, прозрачные цены и 100% гарантия возврата.',
+    ctaCalc: '⚡ Рассчитать стоимость', jrnTitle: 'Как проходит визаран за 4 простых шага',
+    calcTitle: 'Точный расчёт и бронь в 1 клик', priceTitle: 'Официальный прайс-лист · Без скрытых доплат',
+    ruleTitle: 'Правила границ и расписание автобусов', qaTitle: 'Частые вопросы из чатов клиентов EasyTrip',
+    locTitle: 'Офис (ИНН 4202051389), услуги и Babysitter -25%', bookTitle: 'Отправьте 3 детали и забронируйте место за 10 секунд',
+    scenes: ['Главная', '4 шага', 'Калькулятор', 'Прайс', 'Границы', 'Q&A', 'Офис и видео', 'Бронь 24/7'],
     expat: [
-      ['🛠️', 'Исправление ошибок E-Visa', 'Срочное исправление опечаток в паспорте, имени или КПП для успешного въезда.'],
-      ['🏛️', '5-летний безвиз', 'Оформление 5-летнего освобождения от визы (включая случаи с общим ребёнком без брака).'],
-      ['📜', 'Справка о несудимости', 'Для всех гражданств — для Work Permit, ВНЖ (TRC) и иммиграционных целей.'],
-      ['👶', 'Babysitter Vietnam (-25%)', 'Сестринская компания (ИНН 4202015912). Штатные няни в 7 городах. Скидка -25% на визы!']
+      ['🛠️', 'Исправление E-Visa', 'Срочная правка номера паспорта, имени или КПП въезда.'],
+      ['🏛️', '5-летний безвиз', 'Освобождение от визы на 5 лет (вкл. общего ребёнка без брака).'],
+      ['📜', 'Справка о несудимости', 'Для всех гражданств — для Work Permit и ВНЖ (TRC).'],
+      ['👶', 'Babysitter -25%', 'Штатные няни в 7 городах + скидка -25% на визы!']
+    ],
+    qa: [
+      ['Можно ли выбрать место в слипбасе?', 'Да! Места A1–A10 и B1–B10 (нижняя полка нечётные, верхняя чётные; A11/B11 нет). Выбирайте любое свободное белое место на схеме.'],
+      ['До какого времени нужно оплатить бронь?', 'До 14:00 в день выезда (неоплаченная бронь снимается автоматически). Постоянные клиенты Telegram могут оплатить наличными при посадке.'],
+      ['Какие сборы на границе Бо-И (Лаос)?', 'Всего 140.000 ₫ (50k×2 Вьетнам + 20k×2 Лаос). На Мокбае виза Камбоджи уже включена в наш пакет Комбо 90 дней.'],
+      ['Нужно ли печатать E-Visa на границе?', 'Готовую E-Visa присылаем до 11:30. На Мокбае (Камбоджа) печать ОБЯЗАТЕЛЬНА; на Бо-И (Лаос) достаточно показать на телефоне.'],
+      ['Какие документы нужны для E-Visa?', 'Загранпаспорт (срок ≥ 6 мес.), чёткое фото разворота паспорта (4 угла, без бликов) и портрет на белом фоне.'],
+      ['Сколько стоит поездка для детей до 9 лет?', 'Автобус БЕСПЛАТНО (в одной кабине с родителями) + льготная детская E-Visa (1.480.000 ₫).'],
+      ['Делаете ли срочную E-Visa в выходные?', 'Сверхсрочная 1–4 ч работает Пн–Пт. По экстренным случаям в выходные пишите менеджеру в Telegram.'],
+      ['Какая гарантия возврата средств?', '100% возврат комиссии и госпошлины, если услуга не выполнена по нашей вине.']
     ]
   },
   kr: {
     topCta: '⚡ 요금 계산', h1a: '베트남 비자런 &', h1b: '긴급 E-비자 1~4시간',
-    heroDesc: '나트랑·다낭·하노이 출발 라오스·캄보디아·중국 공식 슬리핑 버스 비자런 및 긴급 전자비자. 100% 투명 정찰제 & 환불 보장.',
-    ctaCalc: '⚡ 실시간 견적 계산기', calcTitle: '1초 만에 정확한 요금 계산 & 예약',
-    priceTitle: '공식 정찰제 요금표 · 추가 비용 없음', ruleTitle: '국경별 규정 및 출발 스케줄',
-    expTitle: '비자런 그 이상: 교민 법률 & 가족 케어', bookTitle: '안전한 비자 연장, 10초 만에 문의하세요',
-    scenes: ['홈', '견적기', '요금표', '국경규정', '부가서비스', '오피스·영상', '24시 예약'],
+    heroDesc: '나트랑·다낭·하노이 출발 공식 슬리핑 버스 비자런 및 긴급 전자비자. 실제 전용 차량, 100% 투명 정찰제 & 환불 보장.',
+    ctaCalc: '⚡ 실시간 견적 계산기', jrnTitle: '당일 국경 비자런 4단계 진행 절차',
+    calcTitle: '1초 만에 정확한 요금 계산 & 예약', priceTitle: '공식 정찰제 요금표 · 추가 비용 없음',
+    ruleTitle: '국경별 규정 및 출발 스케줄', qaTitle: '고객님들이 가장 많이 묻는 질문 (Q&A)',
+    locTitle: '정식 법인 오피스 & 교민 토탈 케어 (-25%)', bookTitle: '3가지 정보만 보내면 10초 만에 좌석 확정',
+    scenes: ['홈', '4단계 여정', '견적기', '요금표', '국경규정', 'Q&A', '오피스·영상', '24시 예약'],
     expat: [
-      ['🛠️', 'E-비자 오류 긴급 수정', '여권번호·영문명·입국공항 오기입 시 신속 수정 지원.'],
-      ['🏛️', '베트남 5년 비자 면제', '베트남 배우자/가족 동반 장기 체류자를 위한 5년 비자 면제 대행.'],
-      ['📜', '범죄경력증명서 발급', '워크퍼밋(WP)·임시거주증(TRC)용 전 국적 대행.'],
-      ['👶', 'Babysitter Vietnam (25% 할인)', '자매회사(4202015912) 정규직 보모 이용 시 비자·패스트트랙 25% 할인!']
+      ['🛠️', 'E-비자 오류 수정', '여권번호·영문명·입국공항 오기입 신속 수정.'],
+      ['🏛️', '5년 비자 면제', '베트남 가족 동반 5년 면제서 대행.'],
+      ['📜', '범죄경력증명서', '워크퍼밋·TRC용 전 국적 발급 대행.'],
+      ['👶', 'Babysitter -25%', '정규직 보모 이용 시 비자·패스트트랙 25% 할인!']
+    ],
+    qa: [
+      ['슬리핑 버스 좌석을 직접 선택할 수 있나요?', '네! A1~A10, B1~B10 중 실시간 좌석표에서 빈 좌석(1층 홀수, 2층 짝수)을 직접 선택하실 수 있습니다.'],
+      ['결제 마감 시간은 언제인가요?', '출발 당일 14:00까지 결제를 완료해야 좌석이 확정됩니다 (미결제 시 자동 취소).'],
+      ['보이(Bo Y) 국경 현장 수수료는 얼마인가요?', '총 140,000동(베트남 50k×2 + 라오스 20k×2)만 현장에서 지불하시면 됩니다.'],
+      ['긴급 4시간 E-비자는 출력해야 하나요?', '오전 11:30 전 개별 전달됩니다. 목바이(캄보디아)는 종이 출력 필수, 보이(라오스)는 모바일 제시 가능합니다.'],
+      ['준비 서류는 무엇인가요?', '유효기간 6개월 이상 여권 원본, 4모서리가 잘 보이는 여권 사진, 흰 배경 증명사진이 필요합니다.'],
+      ['만 9세 미만 어린이 요금은 어떻게 되나요?', '버스 좌석 100% 무료(부모 동반)이며 어린이 E-비자 우대 요금(148만동)만 적용됩니다.'],
+      ['주말·공휴일에도 긴급 4시간 비자가 되나요?', '초긴급 1~4시간은 평일(월~금) 기준이며 주말 긴급건은 매니저에게 별도 문의해 주세요.'],
+      ['환불 규정은 어떻게 되나요?', '당사 과실로 미발급 시 대행료 및 정부 수수료 100% 전액 환불해 드립니다.']
     ]
   },
   ar: {
-    topCta: '⚡ احسب السعر', h1a: 'فيزا ران فيتنام و', h1b: 'تأشيرة عاجلة خلال 1–4 ساعات',
-    heroDesc: 'حافلات نوم VIP وليموزين رسمية من نها ترانج ودانانج وهانوي إلى لاوس وكمبوديا والصين. أسعار شفافة وضمان استرداد 100%.',
-    ctaCalc: '⚡ حاسبة الأسعار الفورية', calcTitle: 'احسب السعر الدقيق واحجز بنقرة واحدة',
-    priceTitle: 'قائمة الأسعار الرسمية · بدون رسوم خفية', ruleTitle: 'قواعد الحدود وجدول الرحلات',
-    expTitle: 'خدمات قانونية شاملة ورعاية العائلات', bookTitle: 'أرسل 3 تفاصيل واحجز خلال 10 ثوانٍ',
-    scenes: ['الرئيسية', 'الحاسبة', 'الأسعار', 'الحدود', 'الخدمات', 'المكتب والفيديو', 'احجز 24/7'],
+    topCta: '⚡ احسب السعر', h1a: 'فيزا ران فيتنام و', h1b: 'تأشيرة عاجلة 1–4 ساعات',
+    heroDesc: 'حافلات نوم VIP رسمية من نها ترانج ودانانج وهانوي إلى لاوس وكمبوديا والصين. أسعار شفافة وضمان استرداد 100%.',
+    ctaCalc: '⚡ حاسبة الأسعار الفورية', jrnTitle: 'كيف تتم رحلة الفيزا ران في 4 خطوات سهلة',
+    calcTitle: 'احسب السعر الدقيق واحجز بنقرة واحدة', priceTitle: 'قائمة الأسعار الرسمية · بدون رسوم خفية',
+    ruleTitle: 'قواعد الحدود وجدول الرحلات', qaTitle: 'الأسئلة الشائعة من عملائنا',
+    locTitle: 'المكتب الرسمي وخدمات المقيمين (-25%)', bookTitle: 'أرسل 3 تفاصيل واحجز مقعدك خلال 10 ثوانٍ',
+    scenes: ['الرئيسية', '4 خطوات', 'الحاسبة', 'الأسعار', 'الحدود', 'الأسئلة', 'المكتب', 'احجز 24/7'],
     expat: [
-      ['🛠️', 'تصحيح أخطاء التأشيرة', 'تصحيح سريع لرقم الجواز أو الاسم أو منفذ الدخول.'],
-      ['🏛️', 'إعفاء تأشيرة 5 سنوات', 'تصريح الإعفاء لمدة 5 سنوات للعائلات والمقيمين في فيتنام.'],
-      ['📜', 'السجل الجنائي الفيتنامي', 'لجميع الجنسيات لتصاريح العمل والإقامة (TRC).'],
-      ['👶', 'Babysitter Vietnam (خصم 25%)', 'شركتنا الشقيقة لرعاية الأطفال في 7 مدن مع خصم 25% على التأشيرات!']
+      ['🛠️', 'تصحيح التأشيرة', 'تصحيح سريع لرقم الجواز أو الاسم أو منفذ الدخول.'],
+      ['🏛️', 'إعفاء 5 سنوات', 'تصريح إعفاء لمدة 5 سنوات للعائلات والمقيمين.'],
+      ['📜', 'السجل الجنائي', 'شهادة حسن السيرة لجميع الجنسيات (TRC / Work Permit).'],
+      ['👶', 'Babysitter -25%', 'شركتنا الشقيقة لرعاية الأطفال مع خصم 25% على التأشيرة!']
+    ],
+    qa: [
+      ['هل يمكنني اختيار مقعدي في الحافلة؟', 'نعم، يمكنك اختيار أي مقعد متاح (A1–A10 و B1–B10) مباشرة من مخطط المقاعد المباشر.'],
+      ['ما هو الموعد النهائي للدفع وتأكيد المقعد؟', 'قبل الساعة 14:00 في يوم المغادرة لتأكيد الحجز تلقائياً.'],
+      ['هل يجب طباعة التأشيرة الإلكترونية عند الحدود؟', 'في منفذ موك باي (كمبوديا) الطباعة الورقية إلزامية؛ أما في منفذ بو ي (لاوس) فتكفي النسخة الرقمية على الهاتف.'],
+      ['ما هي المستندات المطلوبة للتأشيرة؟', 'جواز سفر ساري لمدة 6 أشهر على الأقل، صورة واضحة للجواز (4 زوايا) وصورة شخصية بخلفية بيضاء.'],
+      ['ما هي رسوم الأطفال أقل من 9 سنوات؟', 'تذكرة الحافلة مجانية 100%، مع سعر مخفض لتأشيرة الأطفال (2.98M ₫).'],
+      ['هل تعمل التأشيرة العاجلة (4 ساعات) في عطلة نهاية الأسبوع؟', 'تعمل من الإثنين إلى الجمعة؛ للحالات الطارئة في العطلة يرجى التواصل مع المدير مباشرة.'],
+      ['ما هو ضمان استرداد الأموال؟', 'ضمان استرداد 100% لرسوم الخدمة والرسوم الحكومية في حال عدم التنفيذ.'],
+      ['هل يوجد خصم لعملاء Babysitter Vietnam؟', 'نعم! يحصل عملاء Babysitter Vietnam على خصم 25% على خدمات التأشيرة والمسار السريع.']
     ]
   },
   vi: {
     topCta: '⚡ Tính giá nhanh', h1a: 'Xe Buýt Visa Run &', h1b: 'E-Visa Khẩn 1h–4h',
     heroDesc: 'Hệ thống xe giường nằm VIP & Limousine chính hãng từ Nha Trang, Đà Nẵng, Hà Nội đi Bờ Y, Mộc Bài, Lao Bảo, Hữu Nghị. Minh bạch 100%, hoàn tiền nếu lỗi dịch vụ.',
-    ctaCalc: '⚡ Tính giá & Đặt ngay', calcTitle: 'Tính giá chính xác theo thị trường & Đặt trong 1 chạm',
-    priceTitle: 'Bảng giá niêm yết chính thức · Không phí ẩn', ruleTitle: 'Luật phân tuyến cửa khẩu & Lịch xe chuẩn',
-    expTitle: 'Hỗ trợ pháp lý Expat & Bán chéo Babysitter Vietnam', bookTitle: 'Gửi nhanh 3 thông tin để tư vấn trong 10 giây',
-    scenes: ['Trang chủ', 'Tính giá', 'Bảng giá', 'Lịch & Luật', 'Dịch vụ Expat', 'Văn phòng & Video', 'Đặt 24/7'],
+    ctaCalc: '⚡ Tính giá & Đặt ngay', jrnTitle: 'Hành trình Visa Run 4 bước thực tế từ đội điều hành xe',
+    calcTitle: 'Tính giá chính xác theo thị trường & Đặt trong 1 chạm', priceTitle: 'Bảng giá niêm yết chính thức · Không phí ẩn',
+    ruleTitle: 'Luật phân tuyến cửa khẩu & Lịch xe chuẩn', qaTitle: 'Giải đáp thực tế từ 8.900+ tin nhắn khách hàng & nhóm xe',
+    locTitle: 'Văn phòng pháp lý (MST 4202051389) & Hệ sinh thái Expat', bookTitle: 'Gửi nhanh 3 thông tin để giữ ghế trong 10 giây',
+    scenes: ['Trang chủ', 'Hành trình 4 bước', 'Tính giá', 'Bảng giá', 'Cửa khẩu', 'Q&A Thực tế', 'Văn phòng', 'Đặt 24/7'],
     expat: [
-      ['🛠️', 'Sửa lỗi E-Visa khẩn cấp', 'Sửa nhanh sai số hộ chiếu, sai tên hoặc cửa khẩu nhập cảnh để kịp chuyến bay.'],
-      ['🏛️', 'Miễn thị thực 5 năm', 'Thủ tục miễn thị thực 5 năm cho người nước ngoài có gia đình/con chung tại Việt Nam.'],
-      ['📜', 'Lý lịch tư pháp (Mọi quốc tịch)', 'Hỗ trợ làm Lý lịch tư pháp số 1 & số 2 cho Work Permit và Thẻ tạm trú (TRC).'],
-      ['👶', 'Babysitter Vietnam (Giảm 25%)', 'Công ty song hành (MST 4202015912). Giảm 25% phí Visa/Fast Track; trẻ < 9 tuổi miễn phí vé xe!']
+      ['🛠️', 'Sửa lỗi E-Visa', 'Sửa nhanh sai số hộ chiếu, tên hoặc cửa khẩu để kịp bay.'],
+      ['🏛️', 'Miễn thị thực 5 năm', 'Thủ tục 5 năm cho gia đình có con chung / vợ chồng VN.'],
+      ['📜', 'Lý lịch tư pháp', 'Làm LLTP cho mọi quốc tịch (Work Permit / TRC).'],
+      ['👶', 'Babysitter -25%', 'Giảm 25% phí Visa/Fast Track; trẻ < 9 tuổi miễn phí vé xe!']
+    ],
+    qa: [
+      ['Khách có được chọn ghế trên xe giường nằm không?', 'Có! Xe có ghế A1–A10 và B1–B10 (tầng dưới số lẻ, tầng trên số chẵn; không có A11/B11 vì là WC). Khách chọn trực tiếp ghế trắng còn trống trên sơ đồ xe.'],
+      ['Hạn chót thanh toán để giữ ghế là mấy giờ?', 'Trước 14:00 ngày khởi hành (quá 14:00 ghế chưa thanh toán sẽ tự hủy). Chuyển khoản ngân hàng hoặc tiền mặt tại văn phòng 21 Phan Vinh.'],
+      ['Lệ phí đóng trực tiếp tại cửa khẩu Bờ Y (Lào) là bao nhiêu?', 'Tổng lệ phí cửa khẩu chỉ 140.000 ₫ (50k×2 phía VN + 20k×2 phía Lào). Tuyến Mộc Bài đã gồm Visa Campuchia trong gói Combo 90D.'],
+      ['E-Visa khẩn 4h trả lúc mấy giờ? Có cần in giấy không?', 'Trả riêng cho khách trong khung 08:00–11:30 sáng hôm sau. Tại Mộc Bài BẮT BUỘC in giấy; tại Bờ Y dùng bản điện tử trên điện thoại.'],
+      ['Cần chuẩn bị giấy tờ gì trước khi đi?', 'Hộ chiếu gốc còn hạn ≥ 6 tháng, ảnh hộ chiếu rõ 4 góc (không lóa/che tay) + ảnh chân dung nền trắng; có mặt trước giờ xe chạy 20–30 phút.'],
+      ['Trẻ em dưới 9 tuổi đi Visa Run tính phí thế nào?', 'Miễn phí 100% vé xe buýt (nằm chung cabin với bố mẹ), chỉ tính phí E-Visa trẻ em ưu đãi (1.480.000 ₫ EN/RU/KR · 2.980.000 ₫ AR).'],
+      ['Thứ 7, Chủ Nhật & ngày Lễ có làm E-Visa khẩn 4h không?', 'E-Visa siêu khẩn 1h–4h hoạt động Thứ 2–Thứ 6. Ca khẩn cuối tuần vui lòng nhắn trực tiếp Quản lý qua Telegram/WhatsApp.'],
+      ['Chính sách hoàn tiền và ưu đãi Babysitter Vietnam?', 'Hoàn 100% phí dịch vụ & lệ phí nhà nước nếu lỗi từ phía công ty. Khách Babysitter Vietnam được giảm 25% phí Visa & Fast Track.']
     ]
   }
 };
 
 let LANG = 'en', SCENE = 0, CITY = 'nhatrang', ROUTE_IDX = 0, LOCK = false;
-const TOTAL_SCENES = 7;
+const TOTAL_SCENES = 8;
 
 function fmt(n) { return Number(n || 0).toLocaleString('vi-VN') + ' ₫'; }
 
@@ -671,8 +809,7 @@ function renderDots() {
 }
 
 function goScene(idx) {
-  const next = Math.max(0, Math.min(TOTAL_SCENES - 1, idx));
-  SCENE = next;
+  SCENE = Math.max(0, Math.min(TOTAL_SCENES - 1, idx));
   document.querySelectorAll('.shot-scene').forEach((el, i) => {
     el.classList.remove('is-active', 'is-past', 'is-future');
     if (i === SCENE) el.classList.add('is-active');
@@ -681,13 +818,12 @@ function goScene(idx) {
   });
   document.getElementById('btn-prev').disabled = SCENE === 0;
   document.getElementById('btn-next').disabled = SCENE === TOTAL_SCENES - 1;
-  document.getElementById('orb1').style.transform = `translate3d(${SCENE * 24}px, ${SCENE * 14}px, 0)`;
-  document.getElementById('orb2').style.transform = `translate3d(${-SCENE * 22}px, ${-SCENE * 12}px, 0)`;
+  document.getElementById('orb1').style.transform = `translate3d(${SCENE * 22}px, ${SCENE * 12}px, 0)`;
+  document.getElementById('orb2').style.transform = `translate3d(${-SCENE * 20}px, ${-SCENE * 10}px, 0)`;
   const names = (TEXTS[LANG] || TEXTS.en).scenes;
   document.getElementById('os-label').textContent = `${SCENE + 1} / ${TOTAL_SCENES} · ${names[SCENE]}`;
   renderDots();
 }
-
 function stepScene(delta) { goScene(SCENE + delta); }
 
 function selectCity(c) {
@@ -699,8 +835,7 @@ function selectCity(c) {
 function renderRoutes() {
   const p = PRICING[LANG] || PRICING.en;
   const routes = getCityRoutes(CITY, p);
-  const box = document.getElementById('route-list');
-  box.innerHTML = routes.map((r, i) => `
+  document.getElementById('route-list').innerHTML = routes.map((r, i) => `
     <div class="route-item ${i === ROUTE_IDX ? 'active' : ''}" onclick="ROUTE_IDX=${i};renderRoutes();recalc();">
       <div><b>${r.name}</b><small>${r.desc}</small></div>
       <div class="route-price">${fmt(r.price)}</div>
@@ -751,8 +886,14 @@ function sendQuickBook(channel) {
   const city = document.getElementById('q-city').value;
   const ref = window.EasyTripUTM ? ('\n' + window.EasyTripUTM.tag()) : '';
   const text = encodeURIComponent(`Hi EasyTrip!\n• Nationality: ${nat}\n• Visa Expiry: ${exp}\n• Current City: ${city}${ref}`);
-  const url = channel === 'tg' ? `${p.tgUrl}?text=${text}` : `https://wa.me/84853201277?text=${text}`;
-  window.open(url, '_blank', 'noopener');
+  window.open(channel === 'tg' ? `${p.tgUrl}?text=${text}` : `https://wa.me/84853201277?text=${text}`, '_blank', 'noopener');
+}
+
+function toggleQa(el) {
+  const item = el.closest('.qa-item');
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.qa-item').forEach(x => x.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
 }
 
 function setLang(l) {
@@ -768,45 +909,49 @@ function setLang(l) {
   document.getElementById('t-h1-2').textContent = t.h1b;
   document.getElementById('t-hero-desc').textContent = t.heroDesc;
   document.getElementById('t-cta-calc').textContent = t.ctaCalc;
+  document.getElementById('t-jrn-title').textContent = t.jrnTitle;
   document.getElementById('t-calc-title').textContent = t.calcTitle;
   document.getElementById('t-price-title').textContent = t.priceTitle;
   document.getElementById('t-rule-title').textContent = t.ruleTitle;
-  document.getElementById('t-exp-title').textContent = t.expTitle;
+  document.getElementById('t-qa-title').textContent = t.qaTitle;
+  document.getElementById('t-loc-title').textContent = t.locTitle;
   document.getElementById('t-book-title').textContent = t.bookTitle;
 
-  // Update 4-market Rate Card values
   const setP = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = fmt(v); };
   setP('p-boy-45', p.boy_45); setP('p-mb-45', p.mb_45); setP('p-boy-90', p.boy_90); setP('p-mb-90', p.mb_90); setP('p-kids', p.kids);
   setP('p-dn-45', p.dn_45); setP('p-dn-90', p.dn_90); setP('p-dn-early', p.dn_early); setP('p-hn-limo', p.hn_limo); setP('p-hn-90', p.hn_90);
   setP('p-ev-35', p.ev.d35); setP('p-ev-2d', p.ev.d2); setP('p-ev-1d', p.ev.d1); setP('p-ev-4h', p.ev.h4); setP('p-ev-2h', p.ev.h2); setP('p-ev-1h', p.ev.h1);
-  setP('p-ft-hn', p.ft_hn); setP('p-ft-sg', p.ft_hn); setP('p-ft-vip', p.ft_vip); setP('p-ft-lao', p.ft_lao);
+  setP('p-ft-hn', p.ft_hn); setP('p-ft-vip', p.ft_vip); setP('p-ft-lao', p.ft_lao);
 
-  // Update Telegram direct buttons by market
   document.getElementById('hero-tg-btn').href = p.tgUrl;
   const ftg = document.getElementById('final-tg-btn');
   ftg.href = p.tgUrl; ftg.textContent = 'Telegram ' + p.tgHandle;
 
-  // Render Expat Cards
   document.getElementById('expat-grid').innerHTML = t.expat.map(c =>
-    `<div class="card"><div style="font-size:26px;margin-bottom:4px;">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p></div>`
+    `<div class="card"><div style="font-size:22px;margin-bottom:3px;">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p></div>`
   ).join('');
+
+  document.getElementById('qa-grid').innerHTML = t.qa.map((item, idx) => `
+    <div class="qa-item ${idx < 2 ? 'open' : ''}">
+      <button class="qa-q" onclick="toggleQa(this)"><span>${item[0]}</span><span>▾</span></button>
+      <div class="qa-a">${item[1]}</div>
+    </div>
+  `).join('');
 
   renderEvisaSelect(); renderRoutes(); recalc(); goScene(SCENE);
 }
 
-// Smooth Wheel, Keyboard & Touch Swipe Navigation (One-Shot Camera Controls)
 window.addEventListener('wheel', function (e) {
   if (LOCK || Math.abs(e.deltaY) < 28) return;
-  const activeInner = document.querySelector('.shot-scene.is-active .shot-inner');
-  if (activeInner) {
-    const atTop = activeInner.scrollTop <= 2;
-    const atBottom = activeInner.scrollTop + activeInner.clientHeight >= activeInner.scrollHeight - 2;
+  const inner = document.querySelector('.shot-scene.is-active .shot-inner');
+  if (inner) {
+    const atTop = inner.scrollTop <= 2;
+    const atBottom = inner.scrollTop + inner.clientHeight >= inner.scrollHeight - 2;
     if (e.deltaY > 0 && !atBottom) return;
     if (e.deltaY < 0 && !atTop) return;
   }
-  LOCK = true;
-  stepScene(e.deltaY > 0 ? 1 : -1);
-  setTimeout(() => { LOCK = false; }, 620);
+  LOCK = true; stepScene(e.deltaY > 0 ? 1 : -1);
+  setTimeout(() => { LOCK = false; }, 600);
 }, { passive: true });
 
 window.addEventListener('keydown', function (e) {
@@ -820,17 +965,16 @@ window.addEventListener('touchstart', e => { touchStartY = e.touches[0].clientY;
 window.addEventListener('touchend', e => {
   const dy = touchStartY - e.changedTouches[0].clientY;
   if (Math.abs(dy) < 55) return;
-  const activeInner = document.querySelector('.shot-scene.is-active .shot-inner');
-  if (activeInner) {
-    const atTop = activeInner.scrollTop <= 2;
-    const atBottom = activeInner.scrollTop + activeInner.clientHeight >= activeInner.scrollHeight - 2;
+  const inner = document.querySelector('.shot-scene.is-active .shot-inner');
+  if (inner) {
+    const atTop = inner.scrollTop <= 2;
+    const atBottom = inner.scrollTop + inner.clientHeight >= inner.scrollHeight - 2;
     if (dy > 0 && !atBottom) return;
     if (dy < 0 && !atTop) return;
   }
   stepScene(dy > 0 ? 1 : -1);
 }, { passive: true });
 
-// Auto-detect language from URL path or query (?lang=ru|kr|ar|en|vi)
 (function init() {
   let l = 'en';
   try {
