@@ -64,13 +64,11 @@
     en: {
       expatBadge: "🌐 FULL EXPAT ECOSYSTEM · EASY TRIP & VISA CO., LTD",
       expatTitle: "Beyond Visa Run: Complete Expat & Family Support",
-      expatDesc: "Licensed company (Tax ID: 4202051389 · Operating since 2015). Full legal documentation, flights, motorbike rentals, and family childcare privileges.",
+      expatDesc: "Licensed company (Tax ID: 4202051389 · Operating since 2015). Full legal documentation, E-Visa correction, 5-year exemption, police checks, and family childcare privileges.",
       cards: [
         { ic: "🛠️", t: "E-Visa Error Correction", d: "Fast correction of wrong passport number, typo in name, or entry port on existing Vietnam E-Visa so you board and clear immigration smoothly." },
         { ic: "🏛️", t: "5-Year Visa Exemption", d: "5-year visa-free permit for foreigners with Vietnamese spouse or family (including cases with a common child without official marriage)." },
         { ic: "📜", t: "Criminal Record (Police Check)", d: "Official Vietnamese Certificate of No Criminal Record for all nationalities — required for Work Permits, TRC, or immigration." },
-        { ic: "✈️", t: "Flight Tickets & Airport Taxi", d: "Affordable domestic & Southeast Asia flight tickets plus fixed-price Cam Ranh Airport Taxi (340.000 ₫) with name-board pickup." },
-        { ic: "🛵", t: "Nha Trang Motorbike Rental", d: "1 day: 340.000 ₫ · 7 days: 1.820.000 ₫ · 14 days: 2.940.000 ₫ · 1 month: 4.100.000 ₫. Delivered directly to your hotel/apartment." },
         { ic: "👶", t: "Babysitter Vietnam (-25% Privilege)", d: "Sister company (Tax ID: 4202015912). 100% salaried in-house nannies in 7 cities. Babysitter clients enjoy 25% OFF Visa & Fast Track; kids < 9 ride Visa Run bus FREE!" }
       ],
       locBadge: "📍 VERIFIED LEGAL OFFICE, PICKUP POINTS & REAL TRIPS",
@@ -80,13 +78,11 @@
     ru: {
       expatBadge: "🌐 ПОЛНАЯ ЭКОСИСТЕМА ДЛЯ ЭКСПАТОВ · EASY TRIP & VISA CO., LTD",
       expatTitle: "Не только Визаран: Полная поддержка экспатов и семей",
-      expatDesc: "Официальная компания (ИНН: 4202051389 · Опыт с 2015 года). Юридические документы, авиабилеты, аренда байков и привилегии для семей.",
+      expatDesc: "Официальная компания (ИНН: 4202051389 · Опыт с 2015 года). Юридические документы, исправление E-Visa, 5-летний безвиз, справка о несудимости и привилегии для семей.",
       cards: [
         { ic: "🛠️", t: "Исправление ошибок в E-Visa", d: "Срочное исправление опечаток в имени, номере паспорта или КПП въезда для гарантированного прохождения границы." },
         { ic: "🏛️", t: "5-летний безвиз во Вьетнам", d: "Оформление 5-летнего освобождения от визы (включая случаи с общим ребёнком без официального брака)." },
         { ic: "📜", t: "Справка о несудимости", d: "Официальная справка для всех гражданств — для Work Permit, ВНЖ (TRC) и иммиграционных процедур." },
-        { ic: "✈️", t: "Авиабилеты и Такси в аэропорт", d: "Выгодные билеты по Вьетнаму/ЮВА и фиксированное такси Аэропорт Камрань ⇄ Нячанг (340.000 ₫)." },
-        { ic: "🛵", t: "Аренда байков в Нячанге", d: "1 день: 340.000 ₫ · 7 дней: 1.820.000 ₫ · 14 дней: 2.940.000 ₫ · 1 месяц: 4.100.000 ₫. Доставка к отелю." },
         { ic: "👶", t: "Babysitter Vietnam (Скидка -25%)", d: "Сестринская компания (ИНН: 4202015912). Штатные няни в 7 городах. Клиентам нянь скидка -25% на визы; дети до 9 лет едут на визаран БЕСПЛАТНО!" }
       ],
       locBadge: "📍 ОФИЦИАЛЬНЫЙ ОФИС, ТОЧКИ ПОСАДКИ И РЕАЛЬНЫЕ ВИДЕО",
@@ -96,13 +92,11 @@
     kr: {
       expatBadge: "🌐 교민 토탈 케어 생태계 · EASY TRIP & VISA CO., LTD",
       expatTitle: "비자런 그 이상: 베트남 체류 & 가족 토탈 지원",
-      expatDesc: "정식 등록 법인 (사업자번호: 4202051389 · 2015년 설립). 비자 오류 수정, 5년 면제, 범죄경력증명서, 항공권, 오토바이 렌탈까지 원스톱 지원.",
+      expatDesc: "정식 등록 법인 (사업자번호: 4202051389 · 2015년 설립). 비자 오류 수정, 5년 면제, 범죄경력증명서 및 가족 보모 연계 할인까지 원스톱 지원.",
       cards: [
         { ic: "🛠️", t: "E-비자 오류 긴급 수정", d: "여권번호·영문명·입국공항 오기입 시 입국 가능하도록 신속 수정 지원." },
         { ic: "🏛️", t: "베트남 5년 비자 면제", d: "베트남 배우자/가족 동반 장기 체류자를 위한 5년 비자 면제서 대행." },
         { ic: "📜", t: "범죄경력증명서 발급", d: "워크퍼밋(WP)·임시거주증(TRC) 신청용 베트남 범죄경력증명서 전 국적 대행." },
-        { ic: "✈️", t: "항공권 & 공항 정찰제 택시", d: "베트남 국내선/동남아 특가 항공권 및 깜란 공항 픽업 택시(340.000 ₫)." },
-        { ic: "🛵", t: "나트랑 오토바이 렌탈", d: "1일 340.000 ₫ · 7일 1.820.000 ₫ · 14일 2.940.000 ₫ · 1개월 4.100.000 ₫." },
         { ic: "👶", t: "Babysitter Vietnam (25% 할인)", d: "자매회사(4202015912) 정규직 보모 서비스 이용 시 비자·패스트트랙 25% 할인, 만 9세 미만 비자런 버스 무료!" }
       ],
       locBadge: "📍 정식 오피스, 탑승 위치 & 실제 비자런 영상",
@@ -112,13 +106,11 @@
     ar: {
       expatBadge: "🌐 منظومة خدمات متكاملة للمقيمين · EASY TRIP & VISA CO., LTD",
       expatTitle: "أكثر من مجرد فيزا ران: دعم شامل للمقيمين والعائلات",
-      expatDesc: "شركة مرخصة رسمياً (الرقم الضريبي: 4202051389 · منذ 2015). تصحيح أخطاء التأشيرة، الإعفاء لمدة 5 سنوات، السجل الجنائي، وتأجير الدراجات.",
+      expatDesc: "شركة مرخصة رسمياً (الرقم الضريبي: 4202051389 · منذ 2015). تصحيح أخطاء التأشيرة، الإعفاء لمدة 5 سنوات، السجل الجنائي، ومزايا العائلات.",
       cards: [
         { ic: "🛠️", t: "تصحيح أخطاء التأشيرة الإلكترونية", d: "تصحيح سريع لأخطاء رقم الجواز أو الاسم أو منفذ الدخول لضمان دخول سلس إلى فيتنام." },
         { ic: "🏛️", t: "إعفاء من التأشيرة لمدة 5 سنوات", d: "استخراج تصريح الإعفاء من التأشيرة لمدة 5 سنوات للعائلات والمقيمين." },
         { ic: "📜", t: "شهادة حسن السيرة والسلوك", d: "استخراج السجل الجنائي الفيتنامي لجميع الجنسيات لتصاريح العمل والإقامة (TRC)." },
-        { ic: "✈️", t: "تذاكر الطيران وتاكسي المطار", d: "تذاكر طيران بأسعار مناسبة وتاكسي مطار كام رانه بسعر ثابت (340.000 ₫)." },
-        { ic: "🛵", t: "تأجير الدراجات في نها ترانج", d: "يوم: 340.000 ₫ · أسبوع: 1.820.000 ₫ · أسبوعان: 2.940.000 ₫ · شهر: 4.100.000 ₫." },
         { ic: "👶", t: "Babysitter Vietnam (خصم 25%)", d: "شركتنا الشقيقة (4202015912) لرعاية الأطفال. خصم 25% على خدمات التأشيرة والمسار السريع، والأطفال أقل من 9 سنوات مجاناً في الحافلة!" }
       ],
       locBadge: "📍 المكتب الرسمي ونقاط الانطلاق وفيديوهات حقيقية",
@@ -128,13 +120,11 @@
     vi: {
       expatBadge: "🌐 HỆ SINH THÁI HỖ TRỢ EXPAT TOÀN DIỆN · EASY TRIP & VISA CO., LTD",
       expatTitle: "Hơn cả Visa Run: Hỗ trợ Pháp lý, Di chuyển & Gia đình",
-      expatDesc: "Doanh nghiệp hợp pháp (MST: 4202051389 · Hoạt động từ 2015). Xử lý trọn gói thủ tục cư trú, sửa lỗi E-Visa, vé máy bay, thuê xe máy và ưu đãi Babysitter Vietnam.",
+      expatDesc: "Doanh nghiệp hợp pháp (MST: 4202051389 · Hoạt động từ 2015). Xử lý trọn gói thủ tục cư trú, sửa lỗi E-Visa, miễn thị thực 5 năm, lý lịch tư pháp và ưu đãi Babysitter Vietnam.",
       cards: [
         { ic: "🛠️", t: "Sửa lỗi E-Visa khẩn cấp", d: "Hỗ trợ sửa nhanh sai số hộ chiếu, sai tên hoặc sai cửa khẩu nhập cảnh để kịp chuyến bay." },
         { ic: "🏛️", t: "Miễn thị thực 5 năm", d: "Thủ tục miễn thị thực 5 năm cho người nước ngoài có gia đình Việt Nam (kể cả có con chung chưa đăng ký kết hôn)." },
         { ic: "📜", t: "Lý lịch tư pháp (Mọi quốc tịch)", d: "Làm Lý lịch tư pháp số 1 & số 2 phục vụ Giấy phép lao động (Work Permit) và Thẻ tạm trú (TRC)." },
-        { ic: "✈️", t: "Vé máy bay & Taxi sân bay", d: "Đặt vé nội địa/Đông Nam Á giá tốt và Taxi sân bay Cam Ranh ⇄ Nha Trang giá cố định (340.000 ₫)." },
-        { ic: "🛵", t: "Thuê xe máy Nha Trang", d: "1 ngày: 340.000 ₫ · 7 ngày: 1.820.000 ₫ · 14 ngày: 2.940.000 ₫ · 1 tháng: 4.100.000 ₫." },
         { ic: "👶", t: "Babysitter Vietnam (Giảm 25%)", d: "Công ty song hành (MST: 4202015912) — 100% bảo mẫu toàn thời gian tại 7 thành phố. Giảm 25% phí Visa/Fast Track; trẻ < 9 tuổi đi xe Visa Run MIỄN PHÍ!" }
       ],
       locBadge: "📍 VĂN PHÒNG PHÁP LÝ, 3 ĐIỂM ĐÓN GPS & VIDEO THỰC TẾ",

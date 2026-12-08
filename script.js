@@ -1454,20 +1454,6 @@ const cityRoutes = {
       descAr: 'خدمة متكاملة من الألف إلى الياء مع ضمان إصدار التأشيرة',
       descKr: 'A부터 Z까지 올인원 대행, 추가 비용 없는 안심 패키지',
       descVi: 'Hành trình trọn gói A-Z, không phát sinh chi phí'
-    },
-    {
-      id: 'nt_taxi',
-      nameVi: 'Airport Taxi Cam Ranh ⇄ Nha Trang Trung Tâm',
-      nameEn: 'Cam Ranh Airport ⇄ Nha Trang City Fixed Taxi',
-      nameRu: 'Такси Аэропорт Камрань ⇄ Нячанг фиксированная цена',
-      nameAr: 'تاكسي مطار كام رانه ⇄ وسط مدينة نها ترانج بسعر ثابت',
-      nameKr: '깜란 공항 ⇄ 나트랑 시내 정찰제 택시',
-      price: 340000,
-      descEn: 'New Mitsubishi Xpander with meet-and-greet name board',
-      descRu: 'Новый Mitsubishi Xpander с именной табличкой в зале прилета',
-      descAr: 'سيارة ميتسوبيشي إكسباندر حديثة مع لوحة استقبال بالاسم',
-      descKr: '미쓰비시 신형 차량, 공항 입국장 네임보드 픽업',
-      descVi: 'Xe Mitsubishi Xpander mới, đón biển tên tại sân bay'
     }
   ],
   hanoi: [
