@@ -14,6 +14,7 @@
   <meta name="twitter:card" content="summary_large_image"/>
   <title>Vietnam Visa Pass — #1 Express Visa Run & Urgent E-Visa In 1 Hour</title>
   <script src="utm_tracker.js" defer></script>
+  <script src="easytrip_content_sync.js" defer></script>
     <link rel="icon" type="image/png" href="favicon.png"/>
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico"/>
   <link rel="apple-touch-icon" href="logo.png"/>
@@ -849,11 +850,11 @@
             <p>Luxury Sleeper Bus to Cambodia & Laos</p>
           </div>
           <div class="p-list">
-            <div class="p-row hot-row"><span>Sleeper Bus to Moc Bai (Cam)</span><strong>1.400.000 ₫ <small>($55)</small></strong></div>
-            <div class="p-row"><span>Sleeper Bus to Bo Y (Laos)</span><strong>1.400.000 ₫ <small>($55)</small></strong></div>
-            <div class="p-row hot-row"><span>Combo Bus + E-Visa 90 Days</span><strong>4.000.000 ₫</strong></div>
-            <div class="p-row"><span>Wi-Fi, Water, Blankets</span><strong>Complimentary</strong></div>
-            <div class="p-row"><span>Border Assistant Guide</span><strong>Included</strong></div>
+            <div class="p-row hot-row"><span>Sleeper Bus to Moc Bai (45D)</span><strong id="pr-nt-45d-cam">1.400.000 ₫</strong></div>
+            <div class="p-row"><span>Sleeper Bus to Bo Y (45D Laos)</span><strong id="pr-nt-45d-lao">1.400.000 ₫</strong></div>
+            <div class="p-row hot-row"><span>Combo 90D Bo Y (Bus + EV 4h)</span><strong id="pr-nt-90d-lao">4.000.000 ₫</strong></div>
+            <div class="p-row hot-row"><span>Combo 90D Moc Bai (+ Cam Visa)</span><strong id="pr-nt-90d-cam">5.000.000 ₫</strong></div>
+            <div class="p-row"><span>Children &lt; 9 yrs (E-Visa)</span><strong id="pr-nt-kids">1.480.000 ₫ (Free Bus)</strong></div>
             <div class="p-row"><span>Cam Ranh Airport Taxi</span><strong>340.000 ₫</strong></div>
           </div>
           <a href="https://wa.me/84868462071?text=Hello%20Vietnam%20Visa%20Express%2C%20I%20want%20to%20book%20Nha%20Trang%20Visa%20Run" target="_blank" class="btn btn-primary w-100">Book Nha Trang Run</a>
@@ -867,12 +868,12 @@
             <p>Lao Bao (Laos) Same-Day Round-Trip</p>
           </div>
           <div class="p-list">
-            <div class="p-row"><span>Sleeper Bus (Tue & Sat)</span><strong>850.000 ₫ <small>($35)</small></strong></div>
-            <div class="p-row"><span>Sleeper Bus (One-way)</span><strong>550.000 ₫</strong></div>
-            <div class="p-row"><span>VIP Car Shared Seat (Daily)</span><strong>850.000 ₫</strong></div>
-            <div class="p-row"><span>Private 7-Seat Charter</span><strong>3.800.000 ₫</strong></div>
-            <div class="p-row hot-row"><span>Combo Bus + E-Visa 3-4h</span><strong>3.900.000 ₫</strong></div>
-            <div class="p-row"><span>Children Under 15</span><strong>500.000 ₫</strong></div>
+            <div class="p-row"><span>Da Nang ⇄ Lao Bao (45D Free)</span><strong id="pr-dn-45d">950.000 ₫</strong></div>
+            <div class="p-row hot-row"><span>Da Nang Combo 90D (Same-day)</span><strong id="pr-dn-90d">3.800.000 ₫</strong></div>
+            <div class="p-row"><span>Da Nang 90D (Early Booking)</span><strong id="pr-dn-90d-early">3.550.000 ₫</strong></div>
+            <div class="p-row"><span>Hanoi ⇄ Huu Nghi (VIP Limo)</span><strong id="pr-hn-limo">1.200.000 ₫</strong></div>
+            <div class="p-row hot-row"><span>Hanoi 90D Combo (Limo + EV)</span><strong id="pr-hn-90d">3.400.000 ₫</strong></div>
+            <div class="p-row"><span>Laos Border Fast Track</span><strong id="pr-ft-laos">300.000 ₫</strong></div>
           </div>
           <a href="https://wa.me/84868462071?text=Hello%20Vietnam%20Visa%20Express%2C%20I%20want%20to%20book%20Da%20Nang%20Visa%20Run" target="_blank" class="btn btn-outline w-100">Book Da Nang Run</a>
         </div>
@@ -885,12 +886,13 @@
             <p>90-Day Tourist (Single / Multi)</p>
           </div>
           <div class="p-list">
-            <div class="p-row"><span>Standard (5–7 days)</span><strong>$45 <small>(1.2M ₫)</small></strong></div>
-            <div class="p-row"><span>Urgent 2 Days</span><strong>$100 <small>(2.6M ₫)</small></strong></div>
-            <div class="p-row"><span>Express 24 Hours</span><strong>$110 <small>(2.85M ₫)</small></strong></div>
-            <div class="p-row hot-row"><span>⚡ Ultra Fast 3–4 Hours</span><strong>$120 <small>(3.1M ₫)</small></strong></div>
-            <div class="p-row"><span>🚀 Super Urgent 1–2 Hours</span><strong>$180 <small>(4.6M ₫)</small></strong></div>
-            <div class="p-row"><span>Multiple Entry Upgrade</span><strong>+$25 <small>(650K ₫)</small></strong></div>
+            <div class="p-row"><span>Standard (3–5 working days)</span><strong id="pr-ev-3-5d">1.810.000 ₫</strong></div>
+            <div class="p-row"><span>Urgent 2 Days</span><strong id="pr-ev-2d">2.150.000 ₫</strong></div>
+            <div class="p-row"><span>Express 1 Day (24h)</span><strong id="pr-ev-1d">2.200.000 ₫</strong></div>
+            <div class="p-row hot-row"><span>⚡ Urgent 4 Hours (Single)</span><strong id="pr-ev-4h">2.600.000 ₫</strong></div>
+            <div class="p-row"><span>🔥 Super Fast 2 Hours</span><strong id="pr-ev-2h">3.400.000 ₫</strong></div>
+            <div class="p-row"><span>🚀 Emergency 1 Hour</span><strong id="pr-ev-1h">4.600.000 ₫</strong></div>
+            <div class="p-row"><span>Multiple Entry Upgrade</span><strong id="pr-ev-multi">+1.000.000 ₫</strong></div>
           </div>
           <a href="https://wa.me/84868462071?text=Hello%20Vietnam%20Visa%20Express%2C%20I%20want%20urgent%20E-Visa" target="_blank" class="btn btn-outline w-100">Apply Urgent E-Visa</a>
         </div>
@@ -903,12 +905,10 @@
             <p>Diplomatic Priority Clearance</p>
           </div>
           <div class="p-list">
-            <div class="p-row"><span>Noi Bai (HAN) Arrival</span><strong>1.200.000 ₫ <small>($48)</small></strong></div>
-            <div class="p-row"><span>Tan Son Nhat (SGN) Arrival</span><strong>1.200.000 ₫ <small>($48)</small></strong></div>
-            <div class="p-row"><span>Da Nang (DAD) Arrival</span><strong>$70 <small>(1.8M ₫)</small></strong></div>
-            <div class="p-row"><span>Cam Ranh (CXR) Arrival</span><strong>$70 <small>(1.8M ₫)</small></strong></div>
-            <div class="p-row"><span>Phu Quoc (PQC) Arrival</span><strong>$70 <small>(1.8M ₫)</small></strong></div>
-            <div class="p-row"><span>VIP Departure Escort</span><strong>$70 <small>(1.8M ₫)</small></strong></div>
+            <div class="p-row"><span>Noi Bai (HAN) / SGN Arrival</span><strong id="pr-ft-sgn-han">1.200.000 ₫</strong></div>
+            <div class="p-row hot-row"><span>DAD / CXR / PQC VIP Arrival</span><strong id="pr-ft-vip">1.855.000 ₫</strong></div>
+            <div class="p-row"><span>VIP Departure Escort</span><strong>1.855.000 ₫</strong></div>
+            <div class="p-row"><span>Babysitter Vietnam Clients</span><strong>-25% OFF</strong></div>
           </div>
           <a href="https://wa.me/84868462071?text=Hello%20Vietnam%20Visa%20Express%2C%20I%20want%20to%20book%20Airport%20Fast%20Track" target="_blank" class="btn btn-outline w-100">Book Fast Track</a>
         </div>
@@ -926,6 +926,65 @@
             • <strong>Full Government State Fee Refund:</strong> 100% refund of the official government state fee if the service cannot be executed or is not performed.
           </p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       EXPAT ECOSYSTEM & ADDITIONAL SERVICES (SYNCED FROM EASYTRIPVISA.COM)
+  ════════════════════════════════════════════ -->
+  <section id="expat-services" class="section pricing-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-badge" id="expat-badge">🌐 FULL EXPAT ECOSYSTEM · EASY TRIP &amp; VISA CO., LTD</span>
+        <h2 class="section-title" id="expat-title">Beyond Visa Run: Complete Expat &amp; Family Support</h2>
+        <p class="section-desc" id="expat-desc">Licensed company (Tax ID: 4202051389 · Operating since 2015). Full legal documentation, flights, motorbike rentals, and family childcare privileges.</p>
+      </div>
+      <div id="expat-cards-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:20px;"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       VERIFIED LEGAL OFFICE, 3 GPS PICKUP POINTS & REAL-TRIP VIDEOS
+  ════════════════════════════════════════════ -->
+  <section id="legal-locations" class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="sub-badge" id="loc-badge">📍 VERIFIED LEGAL OFFICE, PICKUP POINTS &amp; REAL TRIPS</span>
+        <h2 class="section-title" id="loc-title">Licensed Company · Real Fleet · Transparent Operations</h2>
+        <p class="section-desc" id="loc-story">EASY TRIP &amp; VISA CO., LTD (Tax ID: 4202051389) — Operating since 2015 with transparent legal operations in Nha Trang, Da Nang &amp; Hanoi.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:24px;">
+        <div class="pricing-card" style="padding:18px;">
+          <h3 style="margin:0 0 6px;font-size:15.5px;">🏢 Main Legal Office</h3>
+          <p style="margin:0 0 10px;font-size:13.5px;opacity:0.86;">21 Phan Vinh St, Vinh Nguyen Ward, Nha Trang, Khanh Hoa · Tax ID: <strong>4202051389</strong></p>
+          <a href="https://maps.app.goo.gl/LZNTquqEqLaRbSwZ9" target="_blank" rel="noopener" class="btn btn-outline w-100">Open Google Maps ↗</a>
+        </div>
+        <div class="pricing-card" style="padding:18px;">
+          <h3 style="margin:0 0 6px;font-size:15.5px;">🚏 Pickup #1 — Central Nha Trang</h3>
+          <p style="margin:0 0 10px;font-size:13.5px;opacity:0.86;">04 Tran Phu Axis (755W+CFW) · Departure 21:15 (45D Laos daily)</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=12.258617,109.1962066" target="_blank" rel="noopener" class="btn btn-outline w-100">Open Google Maps ↗</a>
+        </div>
+        <div class="pricing-card" style="padding:18px;">
+          <h3 style="margin:0 0 6px;font-size:15.5px;">🚌 Pickup #2 — Oceanus / Hon Chong</h3>
+          <p style="margin:0 0 10px;font-size:13.5px;opacity:0.86;">40 Hon Chong (Muong Thanh Vien Trieu) · Departure 21:30 (Bo Y &amp; Moc Bai)</p>
+          <a href="https://maps.app.goo.gl/y8DjaoCNDsRyZN9B8" target="_blank" rel="noopener" class="btn btn-outline w-100">Open Google Maps ↗</a>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:20px;">
+        <iframe loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px;" src="https://www.youtube.com/embed/KlBujMJgr3E" title="EasyTrip Visa Run Real Trip 1" allowfullscreen></iframe>
+        <iframe loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px;" src="https://www.youtube.com/embed/O1OPevvBv8k" title="EasyTrip Visa Run Real Trip 2" allowfullscreen></iframe>
+        <iframe loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px;" src="https://www.youtube.com/embed/SagP5FOfJd0" title="EasyTrip Visa Run Real Trip 3" allowfullscreen></iframe>
+        <iframe loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px;" src="https://www.youtube.com/embed/sQ-eKXhon64" title="EasyTrip Visa Run Real Trip 4" allowfullscreen></iframe>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+        <a id="loc-tg-direct" href="https://t.me/visaEASYTRIP" target="_blank" rel="noopener" class="btn btn-primary">Telegram @visaEASYTRIP</a>
+        <a href="https://wa.me/84853201277" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp +84 85 320 1277</a>
+        <a href="https://zalo.me/84853201277" target="_blank" rel="noopener" class="btn btn-outline">Zalo OA</a>
+        <a href="https://www.babysittervietnam.com/" target="_blank" rel="noopener" class="btn btn-outline">👶 Babysitter Vietnam (-25%)</a>
       </div>
     </div>
   </section>
