@@ -1532,16 +1532,66 @@ const cityRoutes = {
   ]
 };
 
-const evisaPrices = {
-  none: 0,
-  std_7d: 1200000,
-  urg_2d: 2600000,
-  urg_1d: 2850000,
-  ultra_4h: 3100000,
-  super_1h: 4600000
+/* ============================================================
+   OFFICIAL 4-MARKET PRICING ENGINE (SYNCED WITH EASYTRIPVISA.COM)
+   /english & /korean | /russian (RU & CIS) | /arabic (Middle East)
+   ============================================================ */
+const MARKET_PRICING_CONFIG = {
+  en: {
+    combo90Laos: 4000000,
+    combo90Cam: 5000000,
+    evisa: { none: 0, std_7d: 1200000, urg_2d: 2100000, urg_1d: 2400000, ultra_4h: 2600000, super_1h: 4000000 },
+    multiAddon: 1000000,
+    childEvisa: '1.480.000 ₫',
+    policyHint: '👶 Kids < 9 yrs: FREE bus seat (E-Visa 1.48M ₫) · 🎁 Babysitter Vietnam guests: -25% Visa/Fast Track · 🛂 Bo Y: RU/BY/KR/JP/ASEAN only; other nationalities: Moc Bai (Tue/Thu/Sun).'
+  },
+  kr: {
+    combo90Laos: 4000000,
+    combo90Cam: 5000000,
+    evisa: { none: 0, std_7d: 1200000, urg_2d: 2100000, urg_1d: 2400000, ultra_4h: 2600000, super_1h: 4000000 },
+    multiAddon: 1000000,
+    childEvisa: '1.480.000 ₫',
+    policyHint: '👶 만 9세 미만 어린이: 버스 무료 (E-비자 148만동) · 🎁 Babysitter Vietnam 고객 25% 할인 · 🛂 라오스 보이(Bo Y) 국경 이용 가능 (90일 화/목/일).'
+  },
+  ru: {
+    combo90Laos: 3400000,
+    combo90Cam: 4400000,
+    evisa: { none: 0, std_7d: 1200000, urg_2d: 1700000, urg_1d: 1900000, ultra_4h: 2000000, super_1h: 3500000 },
+    multiAddon: 1000000,
+    childEvisa: '1.480.000 ₫',
+    policyHint: '👶 Дети до 9 лет: автобус БЕСПЛАТНО (E-Visa 1.48M ₫) · 🎁 Клиентам Babysitter Vietnam скидка -25% · 🛂 Бо-И: РФ/РБ/АСЕАН; KZ/UA/UZ/KG — только Мокбай (Вт/Чт/Вс).'
+  },
+  ar: {
+    combo90Laos: 5500000,
+    combo90Cam: 6500000,
+    evisa: { none: 0, std_7d: 2500000, urg_2d: 3500000, urg_1d: 3800000, ultra_4h: 4100000, super_1h: 5500000 },
+    multiAddon: 1000000,
+    childEvisa: '2.980.000 ₫',
+    policyHint: '👶 الأطفال أقل من 9 سنوات: الحافلة مجاناً (تأشيرة 2.98M ₫) · 🎁 خصم 25% لعملاء Babysitter Vietnam · 🛂 مسار موك باي (كمبوديا) متاح لجميع الجنسيات (الثلاثاء/الخميس/الأحد).'
+  },
+  vi: {
+    combo90Laos: 4000000,
+    combo90Cam: 5000000,
+    evisa: { none: 0, std_7d: 1200000, urg_2d: 2100000, urg_1d: 2400000, ultra_4h: 2600000, super_1h: 4000000 },
+    multiAddon: 1000000,
+    childEvisa: '1.480.000 ₫',
+    policyHint: '👶 Trẻ < 9 tuổi: MIỄN PHÍ vé xe (E-Visa 1.48M ₫) · 🎁 Khách Babysitter Vietnam giảm 25% · 🛂 Bờ Y: chỉ Nga/Belarus/Hàn/Nhật/ASEAN; quốc tịch khác: Mộc Bài (T3/T5/CN).'
+  }
 };
 
-const MULTI_ENTRY_ADDON = 650000;
+function getActiveMarketPricing(lang) {
+  return MARKET_PRICING_CONFIG[lang] || MARKET_PRICING_CONFIG.en;
+}
+
+function getEffectiveRoutePrice(route, lang) {
+  if (!route) return 0;
+  const mp = getActiveMarketPricing(lang);
+  if (route.id === 'nt_combo_evisa') return mp.combo90Laos;
+  return route.price;
+}
+
+const evisaPrices = MARKET_PRICING_CONFIG.en.evisa;
+const MULTI_ENTRY_ADDON = 1000000;
 
 /* ============================================================
    GLOBAL FUNCTIONS (CALCULATOR, ROUTE RENDERING & LANGUAGE)
@@ -1591,7 +1641,7 @@ window.renderRouteOptions = function(city) {
           <div class="roc-desc">${descText}</div>
         </div>
       </div>
-      <div class="roc-price">${route.price.toLocaleString('vi-VN')} ₫</div>
+      <div class="roc-price">${getEffectiveRoutePrice(route, currentLang).toLocaleString('vi-VN')} ₫</div>
     `;
 
     card.addEventListener('click', function () {
@@ -1610,15 +1660,28 @@ window.renderRouteOptions = function(city) {
 window.calculateTotal = function() {
   const routes = cityRoutes[selectedCity] || [];
   const route = routes[selectedRouteIndex] || routes[0];
-  const routePrice = route ? route.price : 0;
+  const mp = getActiveMarketPricing(currentLang);
+  const routePrice = getEffectiveRoutePrice(route, currentLang);
 
   const evisaSelect = document.getElementById('calc-evisa-speed');
   const multiCheck = document.getElementById('calc-multi-entry');
 
+  // Đồng bộ giá hiển thị trên dropdown E-Visa theo đúng thị trường đang chọn
+  if (evisaSelect) {
+    Array.from(evisaSelect.options).forEach(function (opt) {
+      const p = mp.evisa[opt.value];
+      if (p > 0) {
+        opt.text = opt.text.replace(/[\d.,]+\s*₫/g, p.toLocaleString('vi-VN') + ' ₫');
+      }
+    });
+  }
+
   const evisaKey = evisaSelect ? evisaSelect.value : 'none';
-  const evisaPrice = evisaPrices[evisaKey] || 0;
+  // Tránh cộng trùng phí E-Visa nếu khách đã chọn gói Combo bao gồm E-Visa 90 ngày
+  const isComboRoute = route && route.id === 'nt_combo_evisa';
+  const evisaPrice = isComboRoute ? 0 : (mp.evisa[evisaKey] || 0);
   const isMulti = multiCheck ? multiCheck.checked : false;
-  const multiPrice = (isMulti && evisaKey !== 'none') ? MULTI_ENTRY_ADDON : 0;
+  const multiPrice = (isMulti && (isComboRoute || evisaKey !== 'none')) ? mp.multiAddon : 0;
 
   const total = routePrice + evisaPrice + multiPrice;
 
@@ -1637,13 +1700,13 @@ window.calculateTotal = function() {
       parts.push(optText);
     }
     if (multiPrice > 0) {
-      const multiLabel = currentLang === 'vi' ? 'Nhiều lần nhập cảnh (+650k)' :
-                         currentLang === 'ru' ? 'Многократный въезд (+650k)' :
-                         currentLang === 'ar' ? 'دخول متعدد (+650k)' :
-                         currentLang === 'kr' ? '복수 입국 (+650k)' : 'Multiple Entry (+650k)';
+      const multiLabel = currentLang === 'vi' ? 'Nhiều lần nhập cảnh (+1.000k)' :
+                         currentLang === 'ru' ? 'Многократный въезд (+1.000k)' :
+                         currentLang === 'ar' ? 'دخول متعدد (+1.000k)' :
+                         currentLang === 'kr' ? '복수 입국 (+1.000k)' : 'Multiple Entry (+1.000k)';
       parts.push(multiLabel);
     }
-    breakdownDisplay.textContent = parts.join(' + ');
+    breakdownDisplay.innerHTML = parts.join(' + ') + `<div style="margin-top:6px;font-size:12px;opacity:0.85">${mp.policyHint}</div>`;
   }
 };
 
@@ -1968,11 +2031,26 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // ── 8. INITIALIZE PAGE STATE ───────────────────────────────
+  // ── 8. INITIALIZE PAGE STATE (URL PATH / QUERY / LOCALSTORAGE) ──
   let initLang = 'en';
   try {
-    const saved = localStorage.getItem('vvp_lang');
-    if (saved && i18n[saved]) initLang = saved;
+    const pathL = (window.location.pathname || '').toLowerCase();
+    const qsLang = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+    const mapLang = { russian: 'ru', ru: 'ru', korean: 'kr', ko: 'kr', kr: 'kr', arabic: 'ar', ar: 'ar', english: 'en', en: 'en', vietnamese: 'vi', vi: 'vi' };
+    if (mapLang[qsLang]) {
+      initLang = mapLang[qsLang];
+    } else if (pathL.includes('/russian')) {
+      initLang = 'ru';
+    } else if (pathL.includes('/korean')) {
+      initLang = 'kr';
+    } else if (pathL.includes('/arabic')) {
+      initLang = 'ar';
+    } else if (pathL.includes('/english')) {
+      initLang = 'en';
+    } else {
+      const saved = localStorage.getItem('vvp_lang');
+      if (saved && i18n[saved]) initLang = saved;
+    }
   } catch(e){}
 
   window.switchLanguage(initLang);
