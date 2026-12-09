@@ -1,0 +1,3 @@
+# Keep heavy MP4 video files local-only to avoid GitHub repo bloat (catalogs, thumbnails & URLs are tracked)
+videos/**/*.mp4
+*.part
